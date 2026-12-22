@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><script src="../assets/js/demo-paginas.js"></script><script src="../assets/js/demo.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Resoluciones · Control de Resoluciones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../assets/css/estilos.css" rel="stylesheet">
+<link href="../assets/css/demo.css" rel="stylesheet">
+</head>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<nav class="navbar navbar-expand-lg barra">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="../inicio.html">
+            <img src="../assets/img/logo-policia.png" alt="" class="logo-inst">
+                        <span><span class="barra-nombre">POLICÍA DE CÓRDOBA</span><span class="barra-sub">División Liquidación de Haberes · Sección Licencias</span></span>
+        </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menú"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-lg-1">
+                                            <li class="nav-item"><a class="nav-link " href="../inicio.html"><i class="bi bi-grid"></i> Resumen</a></li>
+                                            <li class="nav-item"><a class="nav-link active" href="index.html"><i class="bi bi-file-earmark-text"></i> Resoluciones</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../grupos/index.html"><i class="bi bi-collection"></i> Grupos</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../calculos/licencias.html"><i class="bi bi-calculator"></i> Cálculo de licencias</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../calculos/actualizacion.html"><i class="bi bi-arrow-repeat"></i> Actualización</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../calculos/bonificacion.html"><i class="bi bi-award"></i> Bonificación</a></li>
+                                    </ul>
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link icono" href="index--buscar-1.html" title="Buscar resolución" aria-label="Buscar resolución"><i class="bi bi-search"></i></a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="bi bi-person"></i> demo</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><span class="dropdown-item-text small"><strong>Usuario de demostraciÃ³n</strong><br><span class="text-muted">Rol: OPERADOR</span></span></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
+                            <li>
+                                <form method="post" action="../index.html" class="m-0">
+                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                </form>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            </div>
+</nav>
+
+<main class="contenido">
+    <div class="membrete-impreso">
+        <img src="../assets/img/logo-policia.png" alt="" width="60">        <div><strong>Policía de la Provincia de Córdoba</strong><br>División Liquidación de Haberes / Sección Licencias</div>
+    </div>
+    <div class="encabezado">
+        <div>
+            <h1>Resoluciones · Denegada</h1>
+            <nav class="migas no-print" aria-label="Ubicación"><a href="../inicio.html">Inicio</a><i>/</i><a href="index.html">Resoluciones</a></nav>
+        </div>
+        <div class="d-flex gap-2 no-print"><a href="resoluciones.xlsx" class="btn btn-outline-secondary"><i class="bi bi-file-earmark-excel"></i> Exportar a Excel</a><a href="nueva.html" class="btn btn-primary"><i class="bi bi-plus-lg"></i> Nueva resolución</a></div>
+    </div>
+
+    <form class="card shadow-sm mb-3" method="get" id="filtros" data-demo-base="resoluciones/index.php">
+<div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center">
+    <span class="fw-semibold"><strong id="cantidad">0</strong> resoluciones</span>
+    <span class="d-flex flex-wrap gap-2">
+                <span class="dato">Neto: <strong>$ 0,00</strong></span>
+        <span class="dato">Con intereses: <strong>$ 0,00</strong></span>
+    </span>
+</div>
+<div class="card-body row g-2 align-items-end no-print">
+    <div class="col-12 col-lg-3"><label class="form-label small mb-1" for="q">Buscar</label>
+        <div class="campo-buscar"><i class="bi bi-search"></i><input class="form-control form-control-sm" type="search" id="q" name="q" value="" placeholder="Apellido, DNI, Nº resolución, expte." ></div></div>
+    <div class="col-6 col-md-4 col-lg-2"><label class="form-label small mb-1" for="estado">Estado resolución</label>
+        <select class="form-select form-select-sm" id="estado" name="estado"><option value="">Todos los estados</option>
+            <option value="PENDIENTE" >Pendiente</option><option value="ACORDADO" >En curso</option><option value="PAGADO" >Pagado</option><option value="CON_DEUDA" >Con deuda</option><option value="ANULADA_REEMPLAZADA" >Cancelada</option><option value="ESPERAR_RJP" >Esperar R.J.P.</option><option value="JUDICIALIZADO" >Judicializado</option><option value="DENEGADA" selected>Denegada</option></select></div>
+    <div class="col-6 col-md-4 col-lg-1"><label class="form-label small mb-1 text-nowrap" for="ano">Año resol.</label>
+        <select class="form-select form-select-sm" id="ano" name="ano"><option value="">Todos</option>
+            <option >2025</option><option >2024</option><option >2023</option><option >2022</option><option >2021</option><option >2020</option><option >2019</option><option >2017</option></select></div>
+    <div class="col-6 col-md-4 col-lg-2"><label class="form-label small mb-1" for="empleado">Empleado</label>
+        <select class="form-select form-select-sm" id="empleado" name="empleado"><option value="">Todos</option>
+            <option value="ACTIVO" >En actividad</option><option value="RETIRADO" >Retiro</option><option value="BAJA" >Baja</option><option value="CESE" >Cese</option><option value="FALLECIDO" >Fallecimiento</option></select></div>
+    <div class="col-6 col-md-4 col-lg-2"><label class="form-label small mb-1" for="concepto">Concepto</label>
+        <select class="form-select form-select-sm" id="concepto" name="concepto"><option value="">Todos</option>
+            <option >LICENCIAS</option><option >ACTUALIZACION DE LICENCIAS</option><option >INTERESES</option><option >BONIFICACION POR RETIRO</option><option >ACTUALIZACION DE BONIFICACION POR RETIRO</option><option >OTROS CONCEPTOS</option></select></div>
+    <div class="col-6 col-md-4 col-lg-1"><label class="form-label small mb-1" for="pdf">PDF</label>
+        <select class="form-select form-select-sm" id="pdf" name="pdf"><option value="">Todos</option>
+            <option value="si" >Con PDF</option><option value="no" >Sin PDF</option></select></div>
+    <div class="col-6 col-md-4 col-lg-1 d-flex gap-1"><button class="btn btn-primary btn-sm flex-fill" title="Buscar" aria-label="Buscar"><i class="bi bi-search"></i></button>
+        <a class="btn btn-outline-secondary btn-sm" title="Quitar filtros" aria-label="Quitar filtros" href="index.html"><i class="bi bi-x-lg"></i></a></div>
+</div></form>
+
+<div class="card shadow-sm">
+    <div class="table-scroll">
+        <table class="table table-sm table-hover align-middle mb-0 table-resol">
+            <thead><tr><th>Resolución</th><th>Estado</th><th>DNI</th><th>Beneficiario</th><th>Baja / retiro</th><th>Concepto</th><th class="num">Monto resolución</th><th class="num">Deuda</th><th class="num">Neto a cobrar</th><th class="num">Con intereses</th><th>PDF</th></tr></thead>
+            <tbody>
+                        <tr><td colspan="11" class="text-center text-muted py-4">No hay resoluciones con esos filtros.</td></tr>            </tbody>
+        </table>
+    </div>
+    </div>
+</main>
+
+<footer class="text-center text-muted small py-3 no-print">
+    Control de Resoluciones · División Liquidación de Haberes / Sección Licencias · Uso interno
+     · Conectado como <strong>demo</strong></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>const BASE_URL = "..";</script>
+<script src="../assets/js/app.js"></script>
+<script>document.getElementById('filtros').addEventListener('change', e => { if (e.target.matches('select')) e.currentTarget.submit(); });</script></body>
+</html>

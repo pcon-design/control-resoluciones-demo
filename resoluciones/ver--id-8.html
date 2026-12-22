@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><script src="../assets/js/demo-paginas.js"></script><script src="../assets/js/demo.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>R.J.P. 09876/2017 · Control de Resoluciones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../assets/css/estilos.css" rel="stylesheet">
+<link href="../assets/css/demo.css" rel="stylesheet">
+</head>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<nav class="navbar navbar-expand-lg barra">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="../inicio.html">
+            <img src="../assets/img/logo-policia.png" alt="" class="logo-inst">
+                        <span><span class="barra-nombre">POLICÍA DE CÓRDOBA</span><span class="barra-sub">División Liquidación de Haberes · Sección Licencias</span></span>
+        </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menú"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-lg-1">
+                                            <li class="nav-item"><a class="nav-link " href="../inicio.html"><i class="bi bi-grid"></i> Resumen</a></li>
+                                            <li class="nav-item"><a class="nav-link active" href="index.html"><i class="bi bi-file-earmark-text"></i> Resoluciones</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../grupos/index.html"><i class="bi bi-collection"></i> Grupos</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../calculos/licencias.html"><i class="bi bi-calculator"></i> Cálculo de licencias</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../calculos/actualizacion.html"><i class="bi bi-arrow-repeat"></i> Actualización</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../calculos/bonificacion.html"><i class="bi bi-award"></i> Bonificación</a></li>
+                                    </ul>
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link icono" href="index--buscar-1.html" title="Buscar resolución" aria-label="Buscar resolución"><i class="bi bi-search"></i></a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="bi bi-person"></i> demo</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><span class="dropdown-item-text small"><strong>Usuario de demostraciÃ³n</strong><br><span class="text-muted">Rol: OPERADOR</span></span></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
+                            <li>
+                                <form method="post" action="../index.html" class="m-0">
+                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                </form>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            </div>
+</nav>
+
+<main class="contenido">
+    <div class="membrete-impreso">
+        <img src="../assets/img/logo-policia.png" alt="" width="60">        <div><strong>Policía de la Provincia de Córdoba</strong><br>División Liquidación de Haberes / Sección Licencias</div>
+    </div>
+    <div class="encabezado">
+        <div>
+            <h1>R.J.P. 09876/2017 · ROMERO HECTOR RAUL</h1>
+            <nav class="migas no-print" aria-label="Ubicación"><a href="../inicio.html">Inicio</a><i>/</i><a href="index.html">Resoluciones</a><i>/</i>R.J.P. 09876/2017</nav>
+        </div>
+        <div class="d-flex gap-2 no-print"><a href="index.html" class="btn btn-outline-secondary btn-sm"><i class="bi bi-arrow-left"></i> Listado</a><a href="editar--id-8.html" class="btn btn-outline-primary btn-sm"><i class="bi bi-pencil"></i> Editar</a></div>
+    </div>
+
+        <div class="alert alert-dark"><i class="bi bi-bank"></i> <strong>Judicializado.</strong> El beneficiario inició acciones legales: no se puede procesar el pago.</div>
+
+<div class="row g-3">
+    <div class="col-lg-4 order-lg-2">
+        <div class="card shadow-sm mb-3">
+            <div class="card-header py-2 d-flex justify-content-between align-items-center"><span class="fw-semibold">Estado</span><span class="badge text-bg-dark">Judicializado</span></div>
+            <div class="card-body">
+                <table class="table table-sm tabla-calculo">
+                    <tr><td>Monto resolución</td><td class="num">$ 640.000,00</td></tr>
+                    <tr><td>Deuda</td><td class="num">$ 0,00</td></tr>
+                    <tr class="fw-bold"><td>Neto a cobrar</td><td class="num ">$ 640.000,00</td></tr>
+                                            <tr><td>Intereses <span class="text-muted">(3335 días)</span></td><td class="num">$ 350.860,27</td></tr>
+                        <tr><td>Neto con intereses</td><td class="num">$ 990.860,27</td></tr>
+                                                        </table>
+                                                                                                                                <button class="btn btn-outline-secondary btn-sm w-100" data-bs-toggle="modal" data-bs-target="#mReactivar"><i class="bi bi-arrow-counterclockwise"></i> Quitar judicializado</button>            </div>
+        </div>
+
+        <div class="card shadow-sm mb-3" id="pdf">
+            <div class="card-header py-2 fw-semibold"><i class="bi bi-file-earmark-pdf"></i> PDF de la resolución</div>
+            <div class="card-body">
+                <p class="text-muted mb-0 small">Sin PDF cargado.</p>                                    <form method="post" enctype="multipart/form-data" action="subir_pdf.html" class="input-group input-group-sm mt-2">
+                        <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="id" value="8">
+                        <input type="file" class="form-control" name="pdf" accept="application/pdf,.pdf" required aria-label="Archivo PDF">
+                        <button class="btn btn-outline-primary">Subir</button>
+                    </form>
+                            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-8 order-lg-1">
+                
+        <div class="card shadow-sm mb-3">
+            <div class="card-header py-2 fw-semibold"><i class="bi bi-file-earmark-text"></i> Datos</div>
+            <dl class="card-body ficha row mb-0 pb-1">
+                                    <div class="col-6 col-md-4"><dt>Apellido y nombre</dt><dd>ROMERO HECTOR RAUL</dd></div>
+                                    <div class="col-6 col-md-4"><dt>DNI</dt><dd>19.999.000</dd></div>
+                                    <div class="col-6 col-md-4"><dt>Jerarquía</dt><dd>COMISARIO GENERAL ®</dd></div>
+                                    <div class="col-6 col-md-4"><dt>Motivo de baja</dt><dd>Retiro</dd></div>
+                                    <div class="col-6 col-md-4"><dt>Fecha de baja / retiro</dt><dd>29/12/2017</dd></div>
+                                    <div class="col-6 col-md-4"><dt>Teléfonos</dt><dd>—</dd></div>
+                                    <div class="col-6 col-md-4"><dt>Correo electrónico</dt><dd>—</dd></div>
+                                    <div class="col-6 col-md-4"><dt>Instrumento legal</dt><dd>R.J.P.</dd></div>
+                                    <div class="col-6 col-md-4"><dt>Nº / año</dt><dd>09876/2017</dd></div>
+                                    <div class="col-6 col-md-4"><dt>Fecha resolución</dt><dd>04/11/2017</dd></div>
+                                    <div class="col-6 col-md-4"><dt>Expte.</dt><dd>0001-000876/2017</dd></div>
+                                    <div class="col-6 col-md-4"><dt>Concepto</dt><dd>ACTUALIZACION BONIFICACION POR RETIRO</dd></div>
+                                <div class="col-12"><dt>Detalle / observaciones</dt><dd>Inició acciones legales.</dd></div>            </dl>
+        </div>
+
+        
+        <div class="card shadow-sm mb-3">
+            <div class="card-header py-2 fw-semibold"><i class="bi bi-clock-history"></i> Historial</div>
+            <ul class="list-group list-group-flush small">
+                                <li class="list-group-item py-2 text-muted">Importada de la planilla el 22/12/2026</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+    <div class="modal fade" id="mReactivar" tabindex="-1" aria-label="Quitar judicializado"><div class="modal-dialog ">
+        <form class="modal-content" method="post" enctype="multipart/form-data" action="estado.html" autocomplete="off">
+            <div class="modal-header py-2"><h2 class="modal-title h6">Quitar judicializado</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+            <div class="modal-body"><input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="reactivar"><input type="hidden" name="id" value="8">    <label class="form-label w-100">Motivo <span class="text-danger">*</span><textarea class="form-control" name="motivo" rows="2" maxlength="1000" required></textarea></label>
+</div>
+            <div class="modal-footer py-2"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Volver</button><button class="btn btn-primary">Confirmar</button></div>
+        </form></div></div>
+</main>
+
+<footer class="text-center text-muted small py-3 no-print">
+    Control de Resoluciones · División Liquidación de Haberes / Sección Licencias · Uso interno
+     · Conectado como <strong>demo</strong></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>const BASE_URL = "..";</script>
+<script src="../assets/js/app.js"></script>
+<script>
+// Pasa el id del pago del botón a la ventana que se abre
+document.addEventListener('show.bs.modal', e => {
+    const b = e.relatedTarget;
+    e.target.querySelectorAll('[data-recibe]').forEach(i => { i.value = b?.dataset[i.dataset.recibe] ?? ''; });
+    e.target.querySelectorAll('[data-recibe-texto]').forEach(p => { p.textContent = b?.dataset.texto ?? ''; });
+});
+(() => {
+    document.addEventListener('click', e => {
+        const b = e.target.closest('[data-monto]');
+        if (b) { b.form.elements.monto.value = b.dataset.monto; }
+    });
+    // Los intereses se calculan a la fecha elegida. Si el monto se escribió a mano, no se toca.
+    const neto = 640000, tasa = 0.06, desde = '2017-11-04';
+    document.addEventListener('change', e => {
+        if (e.target.name !== 'fecha_pago') return;
+        const b = e.target.form.querySelector('[data-con-intereses]'), campo = e.target.form.elements.monto;
+        if (!b || !e.target.value) return;
+        const antes = b.dataset.monto;
+        const total = neto + Math.round(neto * (tasa / 365) * diasEntre(desde, e.target.value) * 100) / 100;
+        b.dataset.monto = fmtMoneda(total).replace('$ ', '');
+        b.textContent = 'Con intereses: ' + fmtMoneda(total);
+        if (campo.value === antes) { campo.value = b.dataset.monto; }
+    });
+})();
+</script>
+</body>
+</html>
