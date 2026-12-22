@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><script src="../assets/js/demo-paginas.js"></script><script src="../assets/js/demo.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grupo 5/2026 · Control de Resoluciones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../assets/css/estilos.css" rel="stylesheet">
+<link href="../assets/css/demo.css" rel="stylesheet">
+</head>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<nav class="navbar navbar-expand-lg barra">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="../inicio.html">
+            <img src="../assets/img/logo-policia.png" alt="" class="logo-inst">
+                        <span><span class="barra-nombre">POLICÍA DE CÓRDOBA</span><span class="barra-sub">División Liquidación de Haberes · Sección Licencias</span></span>
+        </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menú"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-lg-1">
+                                            <li class="nav-item"><a class="nav-link " href="../inicio.html"><i class="bi bi-grid"></i> Resumen</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../resoluciones/index.html"><i class="bi bi-file-earmark-text"></i> Resoluciones</a></li>
+                                            <li class="nav-item"><a class="nav-link active" href="index.html"><i class="bi bi-collection"></i> Grupos</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../calculos/licencias.html"><i class="bi bi-calculator"></i> Cálculo de licencias</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../calculos/actualizacion.html"><i class="bi bi-arrow-repeat"></i> Actualización</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../calculos/bonificacion.html"><i class="bi bi-award"></i> Bonificación</a></li>
+                                    </ul>
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link icono" href="../resoluciones/index--buscar-1.html" title="Buscar resolución" aria-label="Buscar resolución"><i class="bi bi-search"></i></a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="bi bi-person"></i> demo</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><span class="dropdown-item-text small"><strong>Usuario de demostraciÃ³n</strong><br><span class="text-muted">Rol: OPERADOR</span></span></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
+                            <li>
+                                <form method="post" action="../index.html" class="m-0">
+                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                </form>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            </div>
+</nav>
+
+<main class="contenido">
+    <div class="membrete-impreso">
+        <img src="../assets/img/logo-policia.png" alt="" width="60">        <div><strong>Policía de la Provincia de Córdoba</strong><br>División Liquidación de Haberes / Sección Licencias</div>
+    </div>
+    <div class="encabezado">
+        <div>
+            <h1>Grupo 5/2026 · R.J.P. Nº 2026/000-00000512</h1>
+            <nav class="migas no-print" aria-label="Ubicación"><a href="../inicio.html">Inicio</a><i>/</i><a href="index.html">Grupos</a><i>/</i>Grupo 5/2026</nav>
+        </div>
+        <div class="d-flex gap-2 no-print"><a href="index.html" class="btn btn-outline-secondary btn-sm"><i class="bi bi-arrow-left"></i> Grupos</a><button class="btn btn-outline-secondary btn-sm" onclick="window.print()"><i class="bi bi-printer"></i> Imprimir</button><a href="editar--id-1.html" class="btn btn-outline-primary btn-sm"><i class="bi bi-pencil"></i> Editar datos</a></div>
+    </div>
+
+    <div class="row g-3 mb-3">
+    <div class="col-xl-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-header d-flex justify-content-between align-items-center"><span class="fw-semibold"><i class="bi bi-collection"></i> Datos</span><span class="badge text-bg-success">Finalizado</span></div>
+            <dl class="card-body ficha row mb-0 pb-1">
+                <div class="col-6"><dt>Expediente</dt><dd>0002-000510/2026</dd></div>
+                <div class="col-6"><dt>R.J.P.</dt><dd>2026/000-00000512 <a href="../assets/demo/resolucion_demo.pdf" target="_blank" title="Ver PDF" aria-label="Ver PDF"><i class="bi bi-file-earmark-pdf text-danger"></i></a></dd></div>
+                <div class="col-6"><dt>Fecha de armado</dt><dd>02/03/2026</dd></div>
+                <div class="col-6"><dt>Cuota máxima por persona</dt><dd>$ 1.000.000,00</dd></div>
+                <div class="col-6"><dt>Monto autorizado</dt><dd>$ 5.000.000,00</dd></div>
+                <div class="col-6"><dt>Cuotas</dt><dd>2 pagada(s) de 2</dd></div>
+                <div class="col-12"><dt>Observaciones</dt><dd>Primer grupo del año.</dd></div>            </dl>
+        </div>
+    </div>
+    <div class="col-xl-4">
+        <div class="card shadow-sm h-100"><div class="card-body">
+            <table class="table table-sm tabla-calculo mb-0">
+                <tr><td>Personas</td><td class="num">2</td></tr>
+                <tr><td>Neto</td><td class="num">$ 1.740.000,00</td></tr>
+                <tr><td>Intereses hasta el acuerdo</td><td class="num">$ 583.916,71</td></tr>
+                <tr class="fw-bold"><td>Total acordado</td><td class="num ">$ 2.323.916,71</td></tr>
+                <tr class="text-success"><td>Pagado</td><td class="num">$ 2.323.916,71</td></tr>
+                <tr class="fw-bold"><td>Saldo</td><td class="num">$ 0,00</td></tr>
+            </table>
+                    </div></div>
+    </div>
+    <div class="col-xl-4">
+        <div class="card shadow-sm h-100 "><div class="card-body d-flex flex-column">
+                            <div class="fs-5 fw-bold text-success"><i class="bi bi-check-circle"></i> Grupo pagado completo</div>
+                <div class="text-muted">Todas sus resoluciones están Pagadas.</div>
+                    </div></div>
+    </div>
+</div>
+
+<div class="card shadow-sm mb-3">
+    <div class="card-header fw-semibold"><i class="bi bi-people"></i> Resoluciones del grupo</div>
+    <div class="table-responsive"><table class="table table-hover align-middle mb-0">
+        <thead><tr><th>Apellido y nombre</th><th>DNI</th><th>Resolución</th><th>Concepto</th><th>Firmó el acuerdo</th><th class="num">Neto</th><th class="num">Total acordado</th><th class="text-center">Cuotas</th><th class="num">Pagado</th><th class="num">Saldo</th><th class="num">Próxima cuota</th><th>Estado</th></tr></thead>
+        <tbody>
+                    <tr><td>AGUERO CLAUDIA MARCELA<small class="d-block text-muted">SARGENTO ®</small></td><td>24.345.678</td>
+                <td><a href="../resoluciones/ver--id-11.html">10822/2022</a></td>
+                <td class="small">LICENCIAS</td>
+                <td>02/03/2026</td><td class="num">$ 760.000,00</td><td class="num">$ 938.277,26</td>
+                <td class="text-center">1 de 1</td>
+                <td class="num">$ 938.277,26</td><td class="num fw-semibold">$ 0,00</td>
+                <td class="num">—</td>
+                <td><span class="badge text-bg-success">Pagado</span></td>
+                </tr>
+                    <tr><td>FERREYRA JORGE OMAR<small class="d-block text-muted">COMISARIO MAYOR ®</small></td><td>18.444.555</td>
+                <td><a href="../resoluciones/ver--id-3.html">10233/2019</a></td>
+                <td class="small">BONIFICACION POR RETIRO</td>
+                <td>02/03/2026</td><td class="num">$ 980.000,00</td><td class="num">$ 1.385.639,45</td>
+                <td class="text-center">2 de 2</td>
+                <td class="num">$ 1.385.639,45</td><td class="num fw-semibold">$ 0,00</td>
+                <td class="num">—</td>
+                <td><span class="badge text-bg-success">Pagado</span></td>
+                </tr>
+                        </tbody>
+        <tfoot><tr class="fw-bold"><td colspan="5">Total · 2 persona(s)</td><td class="num">$ 1.740.000,00</td><td class="num">$ 2.323.916,71</td><td></td><td class="num">$ 2.323.916,71</td><td class="num">$ 0,00</td><td class="num"></td><td colspan="2"></td></tr></tfoot>    </table></div>
+</div>
+
+<div class="card shadow-sm mb-3">
+    <div class="card-header fw-semibold"><i class="bi bi-cash-stack"></i> Cuotas pagadas</div>
+    <div class="table-responsive"><table class="table align-middle mb-0">
+        <thead><tr><th>Cuota</th><th>Fecha de pago</th><th class="num">Personas</th><th class="num">Monto</th><th>Observaciones</th><th>Cargó</th><th class="no-print"></th></tr></thead><tbody>
+                    <tr><td>1</td><td>15/05/2026</td><td class="num">2</td><td class="num">$ 1.938.277,26</td><td>Depositado por Tesorería</td><td>demo</td>
+                <td class="text-end no-print"></td></tr>
+                    <tr><td>2</td><td>15/06/2026</td><td class="num">1</td><td class="num">$ 385.639,45</td><td></td><td>demo</td>
+                <td class="text-end no-print"><button class="btn btn-outline-danger btn-sm py-0" data-bs-toggle="modal" data-bs-target="#mAnular">Anular</button></td></tr>
+                </tbody></table></div>
+</div>
+
+    <div class="modal fade" id="mAnular" tabindex="-1" aria-label="Anular la cuota 2"><div class="modal-dialog"><form class="modal-content" method="post" action="guardar.html" autocomplete="off">
+        <div class="modal-header py-2"><h2 class="modal-title h6">Anular la cuota 2</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+        <div class="modal-body"><input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="anular_cuota"><input type="hidden" name="grupo_id" value="1">        <p>Se borran los pagos de la cuota 2 ($ 385.639,45, 1 persona/s). Las que habían quedado Pagadas vuelven a En curso.</p>
+        <label class="form-label w-100">Motivo <span class="text-danger">*</span><textarea class="form-control" name="motivo" rows="2" required></textarea></label>
+    </div>
+        <div class="modal-footer py-2"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Volver</button><button class="btn btn-danger">Anular cuota</button></div>
+    </form></div></div>
+</main>
+
+<footer class="text-center text-muted small py-3 no-print">
+    Control de Resoluciones · División Liquidación de Haberes / Sección Licencias · Uso interno
+     · Conectado como <strong>demo</strong></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>const BASE_URL = "..";</script>
+<script src="../assets/js/app.js"></script>
+<script>
+document.addEventListener('show.bs.modal', e => {
+    const b = e.relatedTarget;
+    e.target.querySelectorAll('[data-recibe]').forEach(i => { i.value = b?.dataset[i.dataset.recibe] ?? ''; });
+    e.target.querySelectorAll('[data-recibe-texto]').forEach(p => { p.textContent = b?.dataset.texto ?? ''; });
+});
+</script></body>
+</html>
