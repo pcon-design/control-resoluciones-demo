@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><script src="assets/js/demo-paginas.js"></script><script src="assets/js/demo.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Imprimir resumen · Control de Resoluciones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="assets/css/estilos.css" rel="stylesheet">
+<link href="assets/css/demo.css" rel="stylesheet">
+</head>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<nav class="navbar navbar-expand-lg barra">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="inicio.html">
+            <img src="assets/img/logo-policia.png" alt="" class="logo-inst">
+                        <span><span class="barra-nombre">POLICÍA DE CÓRDOBA</span><span class="barra-sub">División Liquidación de Haberes · Sección Licencias</span></span>
+        </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menú"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-lg-1">
+                                            <li class="nav-item"><a class="nav-link active" href="inicio.html"><i class="bi bi-grid"></i> Resumen</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="resoluciones/index.html"><i class="bi bi-file-earmark-text"></i> Resoluciones</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="grupos/index.html"><i class="bi bi-collection"></i> Grupos</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="calculos/licencias.html"><i class="bi bi-calculator"></i> Cálculo de licencias</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="calculos/actualizacion.html"><i class="bi bi-arrow-repeat"></i> Actualización</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="calculos/bonificacion.html"><i class="bi bi-award"></i> Bonificación</a></li>
+                                    </ul>
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link icono" href="resoluciones/index--buscar-1.html" title="Buscar resolución" aria-label="Buscar resolución"><i class="bi bi-search"></i></a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="bi bi-person"></i> demo</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><span class="dropdown-item-text small"><strong>Usuario de demostraciÃ³n</strong><br><span class="text-muted">Rol: OPERADOR</span></span></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
+                            <li>
+                                <form method="post" action="index.html" class="m-0">
+                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                </form>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            </div>
+</nav>
+
+<main class="contenido">
+    <div class="membrete-impreso">
+        <img src="assets/img/logo-policia.png" alt="" width="60">        <div><strong>Policía de la Provincia de Córdoba</strong><br>División Liquidación de Haberes / Sección Licencias</div>
+    </div>
+    <div class="encabezado">
+        <div>
+            <h1>Resumen para imprimir</h1>
+            <nav class="migas no-print" aria-label="Ubicación"><a href="inicio.html">Inicio</a><i>/</i><a href="inicio.html">Resumen</a><i>/</i>Imprimir resumen</nav>
+        </div>
+        <div class="d-flex gap-2 no-print"><a href="inicio.html" class="btn btn-outline-secondary btn-sm"><i class="bi bi-arrow-left"></i> Resumen</a><button class="btn btn-primary btn-sm" onclick="window.print()"><i class="bi bi-printer"></i> Imprimir</button></div>
+    </div>
+
+    <style>@page { size: A4 portrait; margin: 0; } @media print { .hoja { padding: 11mm !important; } .encabezado, .membrete-impreso, .alert { display: none !important; } }</style>
+<article class="hoja hoja-resumen">
+    <header>
+        <img src="assets/img/logo-policia.png" alt="">        <div><strong>Policía de la Provincia de Córdoba</strong><br>División Liquidación de Haberes / Sección Licencias</div>
+    </header>
+    <h2 class="titulo-resumen">RESOLUCIONES PENDIENTES DE PAGO DESDE EL AÑO 2019 AL 22/12/2026</h2>
+        <table class="tabla-resumen">
+        <thead>
+            <tr class="banda"><th colspan="5">LICENCIAS - ACTUALIZACIONES Y/O INTERESES PENDIENTES DE PAGO (SIN ACUERDO)</th></tr>
+            <tr><th>Descripción</th><th class="cant">Cant. de personas</th><th class="monto">Neto</th><th class="monto">Intereses</th><th class="monto">Total con intereses</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>LICENCIAS</td><td class="cant">4</td><td class="monto">$ 3.090.000,00</td><td class="monto">$ 644.628,49</td><td class="monto">$ 3.734.628,49</td></tr><tr><td>RECÁLCULOS DE BONIFICACIÓN POR RETIRO</td><td class="cant">1</td><td class="monto">$ 450.000,00</td><td class="monto">$ 44.013,70</td><td class="monto">$ 494.013,70</td></tr><tr><td>RECÁLCULOS DE LICENCIAS</td><td class="cant">2</td><td class="monto">$ 655.000,00</td><td class="monto">$ 182.147,67</td><td class="monto">$ 837.147,67</td></tr><tr><td>INTERESES (al 22/12/2026). Se actualizará a la fecha de su efectivo pago s/ decreto 9218/80.</td><td class="cant">1</td><td class="monto">$ 380.000,00</td><td class="monto">$ 42.414,25</td><td class="monto">$ 422.414,25</td></tr>                    </tbody>
+        <tfoot>
+            <tr class="subtotal"><td></td><td class="cant">8</td><td class="monto">$ 4.575.000,00</td><td class="monto">$ 913.204,11</td><td class="monto">$ 5.488.204,11</td></tr>
+            <tr class="total"><td colspan="4">TOTAL</td><td class="monto">$ 5.488.204,11</td></tr>
+        </tfoot>
+    </table>
+        <table class="tabla-resumen">
+        <thead>
+            <tr class="banda"><th colspan="5">LICENCIAS - ACTUALIZACIONES DE BONIFICACIÓN POR RETIRO (CON ACUERDOS FIRMADOS)</th></tr>
+            <tr><th>Descripción</th><th class="cant">Cant. de personas</th><th class="monto">Neto</th><th class="monto">Intereses</th><th class="monto">Saldo a pagar</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>GRUPO 6 - AÑO 2026 - 0002-000688/2026 - R.J.P. Nº 2026/000-00000731</td><td class="cant">2</td><td class="monto">$ 5.970.000,00</td><td class="monto">$ 2.157.095,34</td><td class="monto">$ 3.127.095,34</td></tr><tr><td>GRUPO 7 - AÑO 2026</td><td class="cant">2</td><td class="monto">$ 2.810.000,00</td><td class="monto">$ 1.016.171,51</td><td class="monto">$ 3.826.171,51</td></tr>                    </tbody>
+        <tfoot>
+            <tr class="subtotal"><td></td><td class="cant">4</td><td class="monto">$ 8.780.000,00</td><td class="monto">$ 3.173.266,85</td><td class="monto">$ 6.953.266,85</td></tr>
+            <tr class="total"><td colspan="4">TOTAL</td><td class="monto">$ 6.953.266,85</td></tr>
+        </tfoot>
+    </table>
+    <p class="nota">Sin acuerdo: intereses al 22/12/2026, siguen corriendo hasta el pago. Con acuerdo: intereses hasta la fecha del acuerdo; el saldo es lo que falta pagar (en los grupos, de las personas que todavía no cobraron todo).</p>
+</article>
+</main>
+
+<footer class="text-center text-muted small py-3 no-print">
+    Control de Resoluciones · División Liquidación de Haberes / Sección Licencias · Uso interno
+     · Conectado como <strong>demo</strong></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>const BASE_URL = ".";</script>
+<script src="assets/js/app.js"></script>
+<script>document.title = "Resumen resoluciones pendientes 2026-12-22"; ajustarHoja(210, 297);</script></body>
+</html>

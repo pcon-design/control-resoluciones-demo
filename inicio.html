@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><script src="assets/js/demo-paginas.js"></script><script src="assets/js/demo.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Resumen · Control de Resoluciones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="assets/css/estilos.css" rel="stylesheet">
+<link href="assets/css/demo.css" rel="stylesheet">
+</head>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<nav class="navbar navbar-expand-lg barra">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="inicio.html">
+            <img src="assets/img/logo-policia.png" alt="" class="logo-inst">
+                        <span><span class="barra-nombre">POLICÍA DE CÓRDOBA</span><span class="barra-sub">División Liquidación de Haberes · Sección Licencias</span></span>
+        </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menú"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-lg-1">
+                                            <li class="nav-item"><a class="nav-link active" href="inicio.html"><i class="bi bi-grid"></i> Resumen</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="resoluciones/index.html"><i class="bi bi-file-earmark-text"></i> Resoluciones</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="grupos/index.html"><i class="bi bi-collection"></i> Grupos</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="calculos/licencias.html"><i class="bi bi-calculator"></i> Cálculo de licencias</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="calculos/actualizacion.html"><i class="bi bi-arrow-repeat"></i> Actualización</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="calculos/bonificacion.html"><i class="bi bi-award"></i> Bonificación</a></li>
+                                    </ul>
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link icono" href="resoluciones/index--buscar-1.html" title="Buscar resolución" aria-label="Buscar resolución"><i class="bi bi-search"></i></a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="bi bi-person"></i> demo</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><span class="dropdown-item-text small"><strong>Usuario de demostraciÃ³n</strong><br><span class="text-muted">Rol: OPERADOR</span></span></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
+                            <li>
+                                <form method="post" action="index.html" class="m-0">
+                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                </form>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            </div>
+</nav>
+
+<main class="contenido">
+    <div class="membrete-impreso">
+        <img src="assets/img/logo-policia.png" alt="" width="60">        <div><strong>Policía de la Provincia de Córdoba</strong><br>División Liquidación de Haberes / Sección Licencias</div>
+    </div>
+    <div class="encabezado">
+        <div>
+            <h1>Control de Resoluciones de Licencias</h1>
+            <nav class="migas no-print" aria-label="Ubicación"><a href="inicio.html">Inicio</a><i>/</i><a href="inicio.html">Resumen</a></nav>
+        </div>
+        <div class="d-flex gap-2 no-print"><a href="resumen_imprimir.html" class="btn btn-outline-secondary"><i class="bi bi-printer"></i> Imprimir resumen</a><a href="resoluciones/nueva.html" class="btn btn-primary"><i class="bi bi-plus-lg"></i> Nueva resolución</a></div>
+    </div>
+
+    <div class="row g-3 mb-3">
+    <div class="col-xl-6">
+        <a class="principal" href="resoluciones/index--estado-PENDIENTE.html">
+            <span class="d-flex flex-wrap gap-2 justify-content-between align-items-center">
+                <span class="pastilla"><i class="bi bi-clock"></i> Pendientes de pago</span>
+                <span class="pastilla redonda">9 resoluciones</span>
+            </span>
+            <span class="monto">$ 4.575.000,00</span>
+            <span><span class="pastilla"><i class="bi bi-info-circle"></i> Con intereses a hoy: $ 5.488.204,11</span></span>
+        </a>
+    </div>
+    <div class="col-xl-6"><div class="row row-cols-1 row-cols-sm-2 g-3 h-100">
+                    <div class="col"><a class="mini" href="resoluciones/index--estado-ACORDADO.html">
+                <span class="d-flex justify-content-between align-items-center"><span>En curso</span><span class="badge text-bg-info">4 res.</span></span>
+                <span class="monto d-block">$ 11.953.266,85</span>
+                <span class="nota"><span class="punto" style="background:#0ea5e9"></span>Se están abonando</span>
+            </a></div>
+                    <div class="col"><a class="mini" href="resoluciones/index--estado-PAGADO.html">
+                <span class="d-flex justify-content-between align-items-center"><span>Pagadas</span><span class="badge text-bg-success">4 res.</span></span>
+                <span class="monto d-block">$ 4.705.976,44</span>
+                <span class="nota"><span class="punto" style="background:#16a34a"></span>Importe total pagado</span>
+            </a></div>
+                    <div class="col"><a class="mini" href="resoluciones/index--estado-JUDICIALIZADO.html">
+                <span class="d-flex justify-content-between align-items-center"><span>Judicializadas</span><span class="badge text-bg-secondary">1 res.</span></span>
+                <span class="monto d-block">$ 640.000,00</span>
+                <span class="nota"><span class="punto" style="background:#334155"></span>No se procesa el pago</span>
+            </a></div>
+                    <div class="col"><a class="mini" href="resoluciones/index--estado-ANULADA-REEMPLAZADA.html">
+                <span class="d-flex justify-content-between align-items-center"><span>Canceladas</span><span class="badge text-bg-light">1 res.</span></span>
+                <span class="monto d-block">$ 210.000,00</span>
+                <span class="nota"><span class="punto" style="background:#94a3b8"></span>Actualizadas por otra resolución</span>
+            </a></div>
+            </div></div>
+</div>
+
+<div class="card shadow-sm mb-3" id="conceptos">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <span class="fw-semibold"><i class="bi bi-bar-chart"></i> Por concepto de pago</span>
+        <span class="d-flex gap-2 no-print">
+            <span class="dropdown">
+                <button class="btn btn-icono btn-outline-secondary" data-bs-toggle="dropdown" title="Filtrar por año" aria-label="Filtrar por año"><i class="bi bi-funnel"></i></button>
+                <ul class="dropdown-menu dropdown-menu-end" style="max-height:300px;overflow:auto">
+                    <li><h6 class="dropdown-header">Año de la resolución</h6></li>
+                    <li><a class="dropdown-item active" href="inicio.html#conceptos">Todos</a></li>
+                    <li><a class="dropdown-item " href="inicio.html#conceptos">2025</a></li><li><a class="dropdown-item " href="inicio.html#conceptos">2024</a></li><li><a class="dropdown-item " href="inicio.html#conceptos">2023</a></li><li><a class="dropdown-item " href="inicio.html#conceptos">2022</a></li><li><a class="dropdown-item " href="inicio.html#conceptos">2021</a></li><li><a class="dropdown-item " href="inicio.html#conceptos">2020</a></li><li><a class="dropdown-item " href="inicio.html#conceptos">2019</a></li><li><a class="dropdown-item " href="inicio.html#conceptos">2017</a></li>                </ul>
+            </span>
+            <a class="btn btn-icono btn-outline-secondary" href="inicio.html" title="Exportar a Excel" aria-label="Exportar a Excel"><i class="bi bi-box-arrow-up-right"></i></a>
+        </span>
+    </div>
+    <div class="table-responsive"><table class="table table-hover align-middle mb-0 tabla-conceptos">
+        <thead><tr><th>Concepto</th><th class="num">Pendientes</th><th class="num">En curso</th><th class="num">Pagadas</th><th class="num">Judicializadas</th><th class="num">Canceladas</th></tr></thead>
+        <tbody>
+                    <tr>
+                <th scope="row">LICENCIAS</th>
+                                    <td class="num"><a href="resoluciones/index--concepto-LICENCIAS_estado-PENDIENTE.html"><strong>5</strong> / $ 3.090.000,00<small>Con intereses: $ 3.734.628,49</small></a>
+                        </td>
+                                    <td class="num"><a href="resoluciones/index--concepto-LICENCIAS_estado-ACORDADO.html"><strong>3</strong><small>$ 7.559.281,10</small></a></td>
+                                    <td class="num"><a href="resoluciones/index--concepto-LICENCIAS_estado-PAGADO.html"><strong>2</strong><small>$ 3.202.349,59</small></a></td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                            </tr>
+                    <tr>
+                <th scope="row">ACTUALIZACION DE LICENCIAS</th>
+                                    <td class="num"><a href="resoluciones/index--concepto-ACTUALIZACION-DE-LICENCIAS_estado-PENDIENTE.html"><strong>2</strong> / $ 655.000,00<small>Con intereses: $ 837.147,67</small></a>
+                        </td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                                    <td class="num"><a href="resoluciones/index--concepto-ACTUALIZACION-DE-LICENCIAS_estado-ANULADA-REEMPLAZADA.html"><strong>1</strong><small>$ 210.000,00</small></a></td>
+                            </tr>
+                    <tr>
+                <th scope="row">INTERESES</th>
+                                    <td class="num"><a href="resoluciones/index--concepto-INTERESES_estado-PENDIENTE.html"><strong>1</strong> / $ 380.000,00<small>Con intereses: $ 422.414,25</small></a>
+                        </td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                                    <td class="num"><a href="resoluciones/index--concepto-INTERESES_estado-PAGADO.html"><strong>1</strong><small>$ 117.987,40</small></a></td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                            </tr>
+                    <tr>
+                <th scope="row">BONIFICACION POR RETIRO</th>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                                    <td class="num"><a href="resoluciones/index--concepto-BONIFICACION-POR-RETIRO_estado-ACORDADO.html"><strong>1</strong><small>$ 4.393.985,75</small></a></td>
+                                    <td class="num"><a href="resoluciones/index--concepto-BONIFICACION-POR-RETIRO_estado-PAGADO.html"><strong>1</strong><small>$ 1.385.639,45</small></a></td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                            </tr>
+                    <tr>
+                <th scope="row">ACTUALIZACION DE BONIFICACION POR RETIRO</th>
+                                    <td class="num"><a href="resoluciones/index--concepto-ACTUALIZACION-DE-BONIFICACION-POR-RETIRO_estado-PENDIENTE.html"><strong>1</strong> / $ 450.000,00<small>Con intereses: $ 494.013,70</small></a>
+                        </td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                                    <td class="num"><a href="resoluciones/index--concepto-ACTUALIZACION-DE-BONIFICACION-POR-RETIRO_estado-JUDICIALIZADO.html"><strong>1</strong><small>$ 640.000,00</small></a></td>
+                                    <td class="num"><span class="text-muted">—</span>
+                        </td>
+                            </tr>
+                </tbody>
+        <tfoot><tr>
+            <th scope="row">TOTAL</th>
+                            <td class="num"><strong>9 / $ 4.575.000,00</strong><small>Con intereses: $ 5.488.204,11</small>
+                    </td>
+                            <td class="num"><strong>4</strong><small>$ 11.953.266,85</small></td>
+                            <td class="num"><strong>4</strong><small>$ 4.705.976,44</small></td>
+                            <td class="num"><strong>1</strong><small>$ 640.000,00</small></td>
+                            <td class="num"><strong>1</strong><small>$ 210.000,00</small></td>
+                    </tr></tfoot>
+    </table></div>
+    <div class="card-footer small text-muted">No se cuentan las que están con deuda (neto negativo), las denegadas ni las que esperan R.J.P.</div>
+</div>
+
+<div class="row g-3">
+    <div class="col-lg-8">
+        <div class="card shadow-sm">
+            <div class="card-header py-2 fw-semibold"><i class="bi bi-bar-chart"></i> Todas las resoluciones por estado</div>
+            <div class="table-responsive"><table class="table table-hover mb-0">
+                <thead><tr><th>Estado</th><th class="num">Cantidad</th><th class="num">Neto</th><th class="num">Total actualizado</th><th class="num">Pagos registrados</th></tr></thead>
+                <tbody>
+                                    <tr>
+                        <td><a class="text-decoration-none" href="resoluciones/index--estado-PENDIENTE.html"><span class="badge text-bg-warning">Pendiente</span></a></td>
+                        <td class="num">9</td>
+                        <td class="num ">$ 4.575.000,00</td>
+                        <td class="num">$ 5.488.204,11</td>
+                        <td class="num">$ 0,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="text-decoration-none" href="resoluciones/index--estado-ACORDADO.html"><span class="badge text-bg-info">En curso</span></a></td>
+                        <td class="num">4</td>
+                        <td class="num ">$ 8.780.000,00</td>
+                        <td class="num">$ 11.953.266,85</td>
+                        <td class="num">$ 5.000.000,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="text-decoration-none" href="resoluciones/index--estado-PAGADO.html"><span class="badge text-bg-success">Pagado</span></a></td>
+                        <td class="num">4</td>
+                        <td class="num ">$ 3.565.000,00</td>
+                        <td class="num">$ 4.705.976,44</td>
+                        <td class="num">$ 4.705.976,44</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="text-decoration-none" href="resoluciones/index--estado-CON-DEUDA.html"><span class="badge text-bg-danger">Con deuda</span></a></td>
+                        <td class="num">1</td>
+                        <td class="num text-danger">$ -347.300,00</td>
+                        <td class="num">$ 0,00</td>
+                        <td class="num">$ 0,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="text-decoration-none" href="resoluciones/index--estado-ANULADA-REEMPLAZADA.html"><span class="badge text-bg-secondary">Cancelada</span></a></td>
+                        <td class="num">1</td>
+                        <td class="num ">$ 210.000,00</td>
+                        <td class="num">$ 210.000,00</td>
+                        <td class="num">$ 0,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="text-decoration-none" href="resoluciones/index--estado-JUDICIALIZADO.html"><span class="badge text-bg-dark">Judicializado</span></a></td>
+                        <td class="num">1</td>
+                        <td class="num ">$ 640.000,00</td>
+                        <td class="num">$ 990.860,27</td>
+                        <td class="num">$ 0,00</td>
+                    </tr>
+                                </tbody>
+                <tfoot><tr class="fw-bold"><td>Total pendiente de pago</td><td class="num">9</td><td class="num">$ 4.575.000,00</td><td class="num">$ 5.488.204,11</td><td></td></tr></tfoot>
+            </table></div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="card shadow-sm"><div class="card-body">
+            <p class="mb-1"><strong>16</strong> beneficiarios.</p>
+            <p class="mb-2"><a href="resoluciones/index--pdf-no.html"><strong>11</strong> resoluciones sin PDF</a></p>
+            <p class="small text-muted mb-0">Intereses: neto × % anual / 365 × días desde la fecha de la resolución. Dejan de correr al registrar un pago o al poner la resolución En curso.</p>
+        </div></div>
+    </div>
+</div>
+</main>
+
+<footer class="text-center text-muted small py-3 no-print">
+    Control de Resoluciones · División Liquidación de Haberes / Sección Licencias · Uso interno
+     · Conectado como <strong>demo</strong></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>const BASE_URL = ".";</script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
