@@ -1,0 +1,7 @@
+.demo-cinta { background: #fef3c7; color: #78350f; border-bottom: 1px solid #fcd34d; font-size: .82rem; text-align: center; padding: .3rem .75rem; }
+.demo-cinta a { color: inherit; font-weight: 600; }
+#demoAviso { position: fixed; left: 50%; bottom: 1.5rem; transform: translate(-50%, 2rem); opacity: 0; transition: .25s; z-index: 3000;
+    background: #1f2937; color: #fff; padding: .7rem 1.1rem; border-radius: .5rem; box-shadow: 0 6px 24px rgba(0,0,0,.25); font-size: .9rem; pointer-events: none; }
+#demoAviso.visible { opacity: 1; transform: translate(-50%, 0); }
+@media print { .demo-cinta, #demoAviso { display: none !important; } }
+.demo-cinta.fija { position: fixed; top: 0; left: 0; right: 0; z-index: 10; }
