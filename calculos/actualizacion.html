@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><script src="../assets/js/demo-paginas.js"></script><script src="../assets/js/demo.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Actualización · Control de Resoluciones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../assets/css/estilos.css" rel="stylesheet">
+<link href="../assets/css/demo.css" rel="stylesheet">
+</head>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<nav class="navbar navbar-expand-lg barra">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="../inicio.html">
+            <img src="../assets/img/logo-policia.png" alt="" class="logo-inst">
+                        <span><span class="barra-nombre">POLICÍA DE CÓRDOBA</span><span class="barra-sub">División Liquidación de Haberes · Sección Licencias</span></span>
+        </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menú"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-lg-1">
+                                            <li class="nav-item"><a class="nav-link " href="../inicio.html"><i class="bi bi-grid"></i> Resumen</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../resoluciones/index.html"><i class="bi bi-file-earmark-text"></i> Resoluciones</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="../grupos/index.html"><i class="bi bi-collection"></i> Grupos</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="licencias.html"><i class="bi bi-calculator"></i> Cálculo de licencias</a></li>
+                                            <li class="nav-item"><a class="nav-link active" href="actualizacion.html"><i class="bi bi-arrow-repeat"></i> Actualización</a></li>
+                                            <li class="nav-item"><a class="nav-link " href="bonificacion.html"><i class="bi bi-award"></i> Bonificación</a></li>
+                                    </ul>
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link icono" href="../resoluciones/index--buscar-1.html" title="Buscar resolución" aria-label="Buscar resolución"><i class="bi bi-search"></i></a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="bi bi-person"></i> demo</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><span class="dropdown-item-text small"><strong>Usuario de demostraciÃ³n</strong><br><span class="text-muted">Rol: OPERADOR</span></span></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
+                            <li>
+                                <form method="post" action="../index.html" class="m-0">
+                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                </form>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            </div>
+</nav>
+
+<main class="contenido">
+    <div class="membrete-impreso">
+        <img src="../assets/img/logo-policia.png" alt="" width="60">        <div><strong>Policía de la Provincia de Córdoba</strong><br>División Liquidación de Haberes / Sección Licencias</div>
+    </div>
+    <div class="encabezado">
+        <div>
+            <h1>Actualización de licencias</h1>
+            <nav class="migas no-print" aria-label="Ubicación"><a href="../inicio.html">Inicio</a><i>/</i><a href="actualizacion.html">Actualización</a></nav>
+        </div>
+        <div class="d-flex gap-2 no-print"><a href="index--tipo-ACTUALIZACION.html" class="btn btn-outline-secondary btn-sm"><i class="bi bi-archive"></i> Guardados</a></div>
+    </div>
+
+    <form method="post" autocomplete="off" id="formCalculo" class="formulario">
+    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">    <div class="row g-3">
+        <div class="col-xl-8">
+            <div class="card shadow-sm mb-3">
+                <div class="card-header fw-semibold"><i class="bi bi-person"></i> Empleado</div>
+                <div class="card-body row g-3">
+                    <div class="col-sm-4 col-md-3"><label class="form-label" for="dni">DNI <span class="text-danger">*</span></label><input type="text" class="form-control" id="dni" name="dni" value="" required data-dni inputmode="numeric" maxlength="12" autofocus></div>                    <div class="col-sm-8 col-md-9"><label class="form-label" for="apellido_nombre">Apellido y nombre <span class="text-danger">*</span></label><input type="text" class="form-control" id="apellido_nombre" name="apellido_nombre" value="" required maxlength="150"></div>                    <div class="col-12 col-md-6"><label class="form-label" for="jerarquia">Jerarquía</label><input type="text" class="form-control" id="jerarquia" name="jerarquia" value="" list="listaJerarquias" maxlength="80"></div>                    <div class="col-6 col-md-3"><label class="form-label" for="situacion_revista">Motivo</label>
+                        <select class="form-select" id="situacion_revista" name="situacion_revista"><option value="ACTIVO" >En actividad</option><option value="RETIRADO" selected>Retiro</option><option value="BAJA" >Baja</option><option value="CESE" >Cese</option><option value="FALLECIDO" >Fallecimiento</option></select></div>
+                    <div class="col-6 col-md-3"><label class="form-label" for="fecha_retiro_cese">Fecha de baja / retiro</label><input type="date" class="form-control" id="fecha_retiro_cese" name="fecha_retiro_cese" value="" ></div>                </div>
+            </div>
+
+                        <div class="card shadow-sm mb-3">
+                <div class="card-header fw-semibold"><i class="bi bi-receipt"></i> Ítems del recibo de sueldo</div>
+                <div class="card-body">
+                    <div class="row g-3 mb-3">
+                        <div class="col-6 col-md-4"><label class="form-label" for="escala_mes">Escala salarial de</label>
+                            <select class="form-select" id="escala_mes" name="escala_mes"><option value="1" >Enero</option><option value="2" >Febrero</option><option value="3" >Marzo</option><option value="4" >Abril</option><option value="5" >Mayo</option><option value="6" >Junio</option><option value="7" >Julio</option><option value="8" >Agosto</option><option value="9" >Septiembre</option><option value="10" >Octubre</option><option value="11" >Noviembre</option><option value="12" selected>Diciembre</option></select></div>
+                        <div class="col-6 col-md-3"><label class="form-label" for="escala_ano">Año <span class="text-danger">*</span></label><input type="text" class="form-control" id="escala_ano" name="escala_ano" value="2026" required inputmode="numeric" maxlength="4"></div>                    </div>
+                    <table class="tabla-carga"><thead><tr><th>Concepto</th><th style="width:34%">Monto ($)</th><th></th></tr></thead>
+                        <tbody id="items">    <tr><td><input class="form-control" name="item_concepto[]" value="ASIGNACION BASICA" maxlength="100" list="listaItems" aria-label="Concepto"></td>
+        <td><input class="form-control text-end" name="item_monto[]" value="" inputmode="decimal" aria-label="Monto"></td><td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+    <tr><td><input class="form-control" name="item_concepto[]" value="TITULO UNIVERSITARIO" maxlength="100" list="listaItems" aria-label="Concepto"></td>
+        <td><input class="form-control text-end" name="item_monto[]" value="" inputmode="decimal" aria-label="Monto"></td><td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+    <tr><td><input class="form-control" name="item_concepto[]" value="DEDICACION FUNCIONAL" maxlength="100" list="listaItems" aria-label="Concepto"></td>
+        <td><input class="form-control text-end" name="item_monto[]" value="" inputmode="decimal" aria-label="Monto"></td><td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+    <tr><td><input class="form-control" name="item_concepto[]" value="ADICIONAL EXTRAORDINARIO REMUNERATIVO" maxlength="100" list="listaItems" aria-label="Concepto"></td>
+        <td><input class="form-control text-end" name="item_monto[]" value="" inputmode="decimal" aria-label="Monto"></td><td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+    <tr><td><input class="form-control" name="item_concepto[]" value="DEDICACION EXCLUSIVA" maxlength="100" list="listaItems" aria-label="Concepto"></td>
+        <td><input class="form-control text-end" name="item_monto[]" value="" inputmode="decimal" aria-label="Monto"></td><td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+    <tr><td><input class="form-control" name="item_concepto[]" value="ANTIGÜEDAD" maxlength="100" list="listaItems" aria-label="Concepto"></td>
+        <td><input class="form-control text-end" name="item_monto[]" value="" inputmode="decimal" aria-label="Monto"></td><td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+    <tr><td><input class="form-control" name="item_concepto[]" value="ADICIONAL POR JERARQUIZACION" maxlength="100" list="listaItems" aria-label="Concepto"></td>
+        <td><input class="form-control text-end" name="item_monto[]" value="" inputmode="decimal" aria-label="Monto"></td><td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+</tbody></table>
+                    <button type="button" class="btn btn-outline-primary btn-sm mt-2" data-agregar="items"><i class="bi bi-plus-lg"></i> Agregar ítem</button>
+                    <div class="form-text">Los conceptos que queden sin monto no se tienen en cuenta ni se imprimen.</div>
+                </div>
+            </div>
+            
+                        <div class="card shadow-sm mb-3">
+                <div class="card-header fw-semibold"><i class="bi bi-calendar3"></i> Licencias pendientes</div>
+                <div class="card-body">
+                    <table class="tabla-carga tabla-angosta"><thead><tr><th>Año</th><th>Días hábiles</th><th></th></tr></thead>
+                        <tbody id="licencias">    <tr><td><input class="form-control" name="lic_ano[]" value="" inputmode="numeric" maxlength="4" aria-label="Año"></td>
+        <td><input class="form-control" name="lic_dias[]" value="" inputmode="numeric" maxlength="3" aria-label="Días hábiles"></td>
+        <td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+    <tr><td><input class="form-control" name="lic_ano[]" value="" inputmode="numeric" maxlength="4" aria-label="Año"></td>
+        <td><input class="form-control" name="lic_dias[]" value="" inputmode="numeric" maxlength="3" aria-label="Días hábiles"></td>
+        <td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+    <tr><td><input class="form-control" name="lic_ano[]" value="" inputmode="numeric" maxlength="4" aria-label="Año"></td>
+        <td><input class="form-control" name="lic_dias[]" value="" inputmode="numeric" maxlength="3" aria-label="Días hábiles"></td>
+        <td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+</tbody></table>
+                    <button type="button" class="btn btn-outline-primary btn-sm mt-2" data-agregar="licencias"><i class="bi bi-plus-lg"></i> Agregar licencia</button>
+
+                    <h3 class="subtitulo-carga">Artículos <span>· días corridos</span></h3>
+                    <table class="tabla-carga tabla-angosta"><thead><tr><th>Art./Año</th><th>Días corridos</th><th></th></tr></thead>
+                        <tbody id="articulos">    <tr><td><input class="form-control" name="art_nombre[]" value="" maxlength="60" placeholder="Ej.: Art. 57/2020" aria-label="Artículo y año"></td>
+        <td><input class="form-control" name="art_dias[]" value="" inputmode="numeric" maxlength="3" aria-label="Días corridos"></td>
+        <td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+    <tr><td><input class="form-control" name="art_nombre[]" value="" maxlength="60" placeholder="Ej.: Art. 57/2020" aria-label="Artículo y año"></td>
+        <td><input class="form-control" name="art_dias[]" value="" inputmode="numeric" maxlength="3" aria-label="Días corridos"></td>
+        <td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+</tbody></table>
+                    <button type="button" class="btn btn-outline-primary btn-sm mt-2" data-agregar="articulos"><i class="bi bi-plus-lg"></i> Agregar artículo</button>
+                    <div class="row g-3 mt-1">
+                        <div class="col-sm-6"><label class="form-label" for="estimulos">Licencias estímulo (días corridos)</label><input type="text" class="form-control" id="estimulos" name="estimulos" value="" inputmode="numeric" maxlength="4"></div>                        <div class="col-sm-6"><label class="form-label" for="antiguedad">Antigüedad policial (días)</label><input type="text" class="form-control" id="antiguedad" name="antiguedad" value="" inputmode="numeric" maxlength="4"></div>                    </div>
+                </div>
+            </div>
+            
+            <div class="card shadow-sm mb-3">
+                <div class="card-header fw-semibold"><i class="bi bi-chat-left-text"></i> Observaciones</div>
+                <div class="card-body"><textarea class="form-control" id="observaciones" name="observaciones" rows="3" maxlength="1000" aria-label="Observaciones"></textarea></div>
+            </div>
+        </div>
+
+        <div class="col-xl-4"><div class="lateral">
+            <div class="card shadow-sm mb-3">
+                <div class="card-header fw-semibold"><i class="bi bi-calculator"></i> Cálculo</div>
+                <div class="card-body row g-3">
+                                            <div class="col-12"><label class="form-label" for="abonado">Ya abonado ($)</label><input type="text" class="form-control" id="abonado" name="abonado" value="" inputmode="decimal"></div>                        <div class="col-12"><label class="form-label" for="abonado_detalle">Detalle de lo abonado</label><input type="text" class="form-control" id="abonado_detalle" name="abonado_detalle" value="" maxlength="200" placeholder="Ej.: R.J.P. 65941/2017"></div>                                        <div class="col-12"><label class="form-label" for="fecha">Fecha del cálculo <span class="text-danger">*</span></label><input type="date" class="form-control" id="fecha" name="fecha" value="2026-12-22" required></div>                </div>
+                <dl class="calculo mb-0">
+                    <div class="fuerte"><dt>Devengado</dt><dd id="rDevengado"></dd></div>                                        <div><dt>Licencias (días hábiles)</dt><dd id="rHabiles"></dd></div>
+                    <div><dt>Equivalen a días corridos</dt><dd id="rRedondeo"></dd></div>
+                    <div><dt>Artículos (días corridos)</dt><dd id="rCorridos"></dd></div>
+                    <div><dt>Licencias estímulo</dt><dd id="rEstimulos"></dd></div>                    <div><dt>Antigüedad policial</dt><dd id="rAntiguedad"></dd></div>
+                    <div class="fuerte"><dt>Total de días</dt><dd id="rDias"></dd></div>
+                                        <div><dt>Total actualizado</dt><dd id="rTotal"></dd></div><div><dt>Ya abonado</dt><dd id="rAbonado"></dd></div>                    <div class="fuerte final"><dt>Neto a cobrar</dt><dd id="rNeto"></dd></div>
+                </dl>
+            </div>
+            <button class="btn btn-guardar w-100"><i class="bi bi-printer"></i> Guardar y ver para imprimir</button>
+        </div></div>
+    </div>
+    <datalist id="listaJerarquias"><option value="COMISARIO ®"><option value="AGENTE"><option value="SUBCOMISARIO ®"><option value="OFICIAL PRINCIPAL"><option value="COMISARIO INSPECTOR ®"><option value="CABO PRIMERO"><option value="SARGENTO ®"><option value="COMISARIO MAYOR ®"><option value="SARGENTO AYUDANTE ®"><option value="OFICIAL AYUDANTE"><option value="COMISARIO GENERAL ®"><option value="CABO ®"></datalist>
+    <datalist id="listaItems"><option value="ASIGNACION BASICA"><option value="TITULO UNIVERSITARIO"><option value="DEDICACION FUNCIONAL"><option value="ADICIONAL EXTRAORDINARIO REMUNERATIVO"><option value="DEDICACION EXCLUSIVA"><option value="ANTIGÜEDAD"><option value="ADICIONAL POR JERARQUIZACION"></datalist>
+</form>
+<template id="tpl-licencias">    <tr><td><input class="form-control" name="lic_ano[]" value="" inputmode="numeric" maxlength="4" aria-label="Año"></td>
+        <td><input class="form-control" name="lic_dias[]" value="" inputmode="numeric" maxlength="3" aria-label="Días hábiles"></td>
+        <td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+</template>
+<template id="tpl-articulos">    <tr><td><input class="form-control" name="art_nombre[]" value="" maxlength="60" placeholder="Ej.: Art. 57/2020" aria-label="Artículo y año"></td>
+        <td><input class="form-control" name="art_dias[]" value="" inputmode="numeric" maxlength="3" aria-label="Días corridos"></td>
+        <td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+</template>
+<template id="tpl-items">    <tr><td><input class="form-control" name="item_concepto[]" value="" maxlength="100" list="listaItems" aria-label="Concepto"></td>
+        <td><input class="form-control text-end" name="item_monto[]" value="" inputmode="decimal" aria-label="Monto"></td><td><button type="button" class="btn btn-icono btn-outline-secondary" data-quitar title="Quitar" aria-label="Quitar fila"><i class="bi bi-x-lg"></i></button></td></tr>
+</template>
+</main>
+
+<footer class="text-center text-muted small py-3 no-print">
+    Control de Resoluciones · División Liquidación de Haberes / Sección Licencias · Uso interno
+     · Conectado como <strong>demo</strong></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>const BASE_URL = "..";</script>
+<script src="../assets/js/app.js"></script>
+<script>
+(() => {
+    const $ = id => document.getElementById(id), form = $('formCalculo'), esAct = true, esBon = false;
+    const entero = v => parseInt(v, 10) || 0;
+    const poner = (id, v) => { if ($(id)) $(id).textContent = v; };
+    const calcular = () => {
+        if (esBon) {
+            const dev = aNumero($('devengado').value), sueldos = aNumero($('sueldos').value);
+            poner('rCuenta', `${fmtMoneda(dev)} × ${String(sueldos).replace('.', ',')}`);
+            poner('rNeto', fmtMoneda(Math.round(dev * sueldos * 100) / 100));
+            return;
+        }
+        const suma = n => [...form.querySelectorAll(`[name="${n}[]"]`)].reduce((s, i) => s + entero(i.value), 0);
+        const dias = { HABILES: suma('lic_dias'), CORRIDOS: suma('art_dias') };
+        const redondeo = Math.round(dias.HABILES * 1.44);
+        const est = esAct ? entero($('estimulos').value) : 0, ant = entero($('antiguedad').value);
+        const total = redondeo + dias.CORRIDOS + est + ant;
+        const dev = esAct ? [...form.querySelectorAll('[name="item_monto[]"]')].reduce((s, i) => s + Math.round(aNumero(i.value) * 100), 0) / 100 : aNumero($('devengado').value);
+        const monto = Math.round(dev / 30.4 * total * 100) / 100, abonado = esAct ? aNumero($('abonado').value) : 0;
+        poner('rDevengado', fmtMoneda(dev)); poner('rHabiles', dias.HABILES); poner('rRedondeo', redondeo); poner('rCorridos', dias.CORRIDOS);
+        poner('rEstimulos', est); poner('rAntiguedad', ant); poner('rDias', total); poner('rTotal', fmtMoneda(monto)); poner('rAbonado', '− ' + fmtMoneda(abonado));
+        poner('rNeto', fmtMoneda(monto - abonado));
+        $('rNeto').classList.toggle('text-danger', monto - abonado < 0);
+    };
+    form.addEventListener('input', calcular);
+    form.addEventListener('click', e => {
+        const mas = e.target.closest('[data-agregar]'), menos = e.target.closest('[data-quitar]');
+        if (mas) {
+            const cuerpo = $(mas.dataset.agregar);
+            cuerpo.append($('tpl-' + mas.dataset.agregar).content.cloneNode(true));
+            cuerpo.lastElementChild.querySelector('input').focus();
+        }
+        if (menos) { menos.closest('tr').remove(); calcular(); }
+    });
+    // Enter pasa al campo siguiente en lugar de guardar a medio cargar
+    form.addEventListener('keydown', e => {
+        if (e.key !== 'Enter' || !e.target.matches('input')) return;
+        e.preventDefault();
+        const todos = [...form.querySelectorAll('input:not([type=hidden]), select, textarea, .btn-guardar')];
+        todos[todos.indexOf(e.target) + 1]?.focus();
+    });
+    const motivo = () => { $('fecha_retiro_cese').disabled = $('situacion_revista').value === 'ACTIVO'; };
+    $('situacion_revista').addEventListener('change', motivo);
+    $('dni').addEventListener('change', async () => {
+        const dni = $('dni').value.replace(/\D/g, '');
+        if (dni.length < 6) return;
+        try {
+            const d = await (await fetch(`${BASE_URL}/ajax/beneficiario.php?dni=${dni}`)).json();
+            if (d.beneficiario) for (const k of ['apellido_nombre', 'jerarquia', 'situacion_revista', 'fecha_retiro_cese']) $(k).value = d.beneficiario[k] ?? '';
+            motivo();
+        } catch { /* si no está cargado, se completa a mano */ }
+    });
+    motivo(); calcular();
+})();
+</script>
+</body>
+</html>
