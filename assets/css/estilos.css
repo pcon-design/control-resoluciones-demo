@@ -266,3 +266,27 @@ a { --bs-link-color-rgb: 37, 99, 235; }
 .caja-grupo { padding: .55rem .7rem; border: 1px solid #bae6fd; border-radius: .45rem; background: #f0f9ff; }
 .borde-cuota { border-color: #86efac; }
 .barra-seleccion { position: sticky; top: 0; z-index: 5; }
+
+/* Grilla de la ficha del grupo: datos secundarios en una segunda línea */
+.tabla-grupo td small { display: block; color: var(--bs-secondary-color); font-size: .78rem; }
+.tabla-grupo td { white-space: nowrap; }
+.tabla-grupo td:first-child { white-space: normal; min-width: 14rem; }
+
+/* Resumen impreso: grupos con sus cuotas */
+.tabla-resumen.cuotas td:first-child { text-align: left; }
+.tabla-resumen.cuotas .grupo td { background: #f2f2f2; font-weight: 700; }
+.tabla-resumen.cuotas .cuota td:first-child { padding-left: 1.6rem; }
+.tabla-resumen.cuotas .estado { width: 22%; text-align: center; white-space: nowrap; }
+.tabla-resumen.cuotas .pagada td { color: #555; }
+.tabla-resumen.cuotas .pagada .estado { font-weight: 600; }
+.tabla-resumen.cuotas .pendiente .estado { font-weight: 700; }
+
+.tabla-resumen.fallecidos td:first-child { text-align: left; }
+.tabla-resumen.fallecidos .estado { width: 13%; text-align: center; white-space: nowrap; font-weight: 600; }
+.tabla-resumen.fallecidos .monto { width: 14%; }
+
+/* Pestañas Todas / Fallecidos del listado */
+.pestanas { border-bottom: 0; }
+.pestanas .nav-link { padding: .45rem 1rem; color: var(--bs-secondary-color); }
+.pestanas .nav-link.active { background: var(--bs-body-bg); font-weight: 600; color: var(--bs-body-color); }
+.con-pestanas { border-top-left-radius: 0; }

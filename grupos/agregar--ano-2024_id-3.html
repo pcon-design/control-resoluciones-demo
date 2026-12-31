@@ -9,7 +9,7 @@
     <link href="../assets/css/estilos.css" rel="stylesheet">
 <link href="../assets/css/demo.css" rel="stylesheet">
 </head>
-<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 31/12/2026.</div>
 <nav class="navbar navbar-expand-lg barra">
     <div class="container-fluid">
         <a class="navbar-brand" href="../inicio.html">
@@ -36,7 +36,7 @@
                             <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
                             <li>
                                 <form method="post" action="../index.html" class="m-0">
-                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
                                 </form>
                             </li>
                         </ul>
@@ -69,28 +69,33 @@
 </form>
 
 <form method="post" action="guardar.html" id="formAgregar">
-    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="agregar"><input type="hidden" name="grupo_id" value="3">
+    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="accion" value="agregar"><input type="hidden" name="grupo_id" value="3">
     <div class="card shadow-sm">
         <div class="card-header d-flex flex-wrap gap-3 justify-content-between align-items-center barra-seleccion">
             <span><strong id="selCant">0</strong> elegida(s) · <strong id="selTotal">$ 0,00</strong> con intereses al <span id="selFecha"></span>
                 </span>
             <span class="d-flex gap-2 align-items-center">
-                <label class="small text-nowrap" for="fecha">Firmaron el acuerdo el</label><input type="date" class="form-control form-control-sm" id="fecha" name="fecha" value="2026-12-22" max="2026-12-22" required style="width:auto">
+                <label class="small text-nowrap" for="fecha">Firmaron el acuerdo el</label><input type="date" class="form-control form-control-sm" id="fecha" name="fecha" value="2026-12-31" max="2026-12-31" required style="width:auto">
                 <button class="btn btn-primary btn-sm text-nowrap" id="btnAgregar" disabled><i class="bi bi-plus-lg"></i> Sumar al grupo</button>
             </span>
         </div>
         <div class="table-scroll"><table class="table table-sm table-hover align-middle mb-0 table-resol">
             <thead><tr><th><input type="checkbox" class="form-check-input" id="todas" aria-label="Elegir todas"></th><th>Resolución</th><th>DNI</th><th>Beneficiario</th><th>Concepto</th><th class="num">Neto</th><th class="num">Con intereses a hoy</th><th class="text-center">Cuotas</th></tr></thead>
             <tbody>
-                            <tr><td><input type="checkbox" class="form-check-input" name="ids[]" value="16" data-neto="290000.00" data-pct="0.06" data-fres="2024-03-04" aria-label="Elegir OJEDA GUSTAVO ADRIAN"></td>
+                            <tr><td><input type="checkbox" class="form-check-input" name="ids[]" value="16" data-neto="290000.00" data-capital="290000" data-pct="0.06" data-fres="2024-03-04" aria-label="Elegir OJEDA GUSTAVO ADRIAN"></td>
                     <td><a class="enlace" href="../resoluciones/ver--id-16.html" target="_blank">11020/2024</a><small>04/03/2024</small></td>
                     <td>22.789.012</td><td>OJEDA GUSTAVO ADRIAN<small>COMISARIO ®</small></td>
-                    <td class="concepto">ACTUALIZACION DE LICENCIAS</td><td class="num">$ 290.000,00</td><td class="num">$ 338.767,67</td>
+                    <td class="concepto">ACTUALIZACION DE LICENCIAS</td><td class="num">$ 290.000,00</td><td class="num">$ 339.196,71</td>
                     <td class="text-center">1</td></tr>
-                            <tr><td><input type="checkbox" class="form-check-input" name="ids[]" value="17" data-neto="615000.00" data-pct="0.06" data-fres="2024-07-22" aria-label="Elegir QUIROGA MARIANA PAOLA"></td>
+                            <tr><td><input type="checkbox" class="form-check-input" name="ids[]" value="21" data-neto="720000.00" data-capital="720000" data-pct="0.06" data-fres="2024-05-20" aria-label="Elegir BRAVO OSCAR ALFREDO"></td>
+                    <td><a class="enlace" href="../resoluciones/ver--id-21.html" target="_blank">11188/2024</a><small>20/05/2024</small></td>
+                    <td>14.321.987</td><td>BRAVO OSCAR ALFREDO<small>SARGENTO ® · fallecido</small></td>
+                    <td class="concepto">LICENCIAS</td><td class="num">$ 720.000,00</td><td class="num">$ 833.030,14</td>
+                    <td class="text-center">1</td></tr>
+                            <tr><td><input type="checkbox" class="form-check-input" name="ids[]" value="17" data-neto="615000.00" data-capital="615000" data-pct="0.06" data-fres="2024-07-22" aria-label="Elegir QUIROGA MARIANA PAOLA"></td>
                     <td><a class="enlace" href="../resoluciones/ver--id-17.html" target="_blank">11105/2024</a><small>22/07/2024</small></td>
                     <td>29.890.123</td><td>QUIROGA MARIANA PAOLA<small>AGENTE</small></td>
-                    <td class="concepto">LICENCIAS</td><td class="num">$ 615.000,00</td><td class="num">$ 704.267,67</td>
+                    <td class="concepto">LICENCIAS</td><td class="num">$ 615.000,00</td><td class="num">$ 705.177,53</td>
                     <td class="text-center">1</td></tr>
                                     </tbody></table></div>
             </div>
@@ -112,7 +117,7 @@
         // Mismo cálculo que el servidor: el total queda fijo con los intereses hasta la fecha del acuerdo.
         const f = document.getElementById('fecha').value, alDia = c => {
             const neto = Number(c.dataset.neto), dias = Math.max(0, Math.round((Date.parse(f) - Date.parse(c.dataset.fres)) / 86400000));
-            return Math.round((neto + Math.round(neto * Number(c.dataset.pct) * dias / 365 * 100) / 100) * 100) / 100;
+            return Math.round((Number(c.dataset.capital) + Math.round(neto * Number(c.dataset.pct) * dias / 365 * 100) / 100) * 100) / 100;
         };
         const elegidas = cajas.filter(c => c.checked), total = f ? elegidas.reduce((s, c) => s + alDia(c), 0) : 0;
         document.getElementById('selFecha').textContent = f ? f.split('-').reverse().join('/') : '—';

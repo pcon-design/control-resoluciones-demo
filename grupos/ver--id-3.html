@@ -9,7 +9,7 @@
     <link href="../assets/css/estilos.css" rel="stylesheet">
 <link href="../assets/css/demo.css" rel="stylesheet">
 </head>
-<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 31/12/2026.</div>
 <nav class="navbar navbar-expand-lg barra">
     <div class="container-fluid">
         <a class="navbar-brand" href="../inicio.html">
@@ -36,7 +36,7 @@
                             <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
                             <li>
                                 <form method="post" action="../index.html" class="m-0">
-                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
                                 </form>
                             </li>
                         </ul>
@@ -95,44 +95,56 @@
 
 <div class="card shadow-sm mb-3">
     <div class="card-header fw-semibold"><i class="bi bi-people"></i> Resoluciones del grupo</div>
-    <div class="table-responsive"><table class="table table-hover align-middle mb-0">
-        <thead><tr><th>Apellido y nombre</th><th>DNI</th><th>Resolución</th><th>Concepto</th><th>Firmó el acuerdo</th><th class="num">Neto</th><th class="num">Total acordado</th><th class="text-center">Cuotas</th><th class="num">Pagado</th><th class="num">Saldo</th><th class="num">Próxima cuota</th><th>Estado</th><th class="no-print"></th></tr></thead>
+    <div class="table-responsive"><table class="table table-hover align-middle mb-0 tabla-grupo">
+        <thead><tr><th>Beneficiario</th><th>Resolución</th><th class="num">Total acordado</th><th class="text-center">Cuotas</th><th class="num">Pagado</th><th class="num">Saldo</th><th>Estado</th><th class="no-print"></th></tr></thead>
         <tbody>
-                    <tr><td>HERRERA PABLO SEBASTIAN<small class="d-block text-muted">SUBCOMISARIO ®</small></td><td>21.234.567</td>
-                <td><a href="../resoluciones/ver--id-10.html">10150/2020</a></td>
-                <td class="small">LICENCIAS</td>
-                <td>10/12/2026</td><td class="num">$ 1.980.000,00</td><td class="num">$ 2.789.467,40</td>
+                    <tr><td><span class="fw-semibold">HERRERA PABLO SEBASTIAN</span><small>DNI 21.234.567</small></td>
+                <td><a href="../resoluciones/ver--id-10.html">10150/2020</a><small>licencias</small></td>
+                <td class="num">$ 2.789.467,40<small>firmó 10/12/2026</small></td>
                 <td class="text-center">0 de 2</td>
-                <td class="num">$ 0,00</td><td class="num fw-semibold">$ 2.789.467,40</td>
-                <td class="num">$ 2.500.000,00</td>
+                <td class="num">$ 0,00</td>
+                <td class="num fw-semibold">$ 2.789.467,40<small class="fw-normal">próxima $ 2.500.000,00</small></td>
                 <td><span class="badge text-bg-info">En curso</span></td>
-                <td class="text-end no-print"><button class="btn btn-outline-secondary btn-sm py-0" data-bs-toggle="modal" data-bs-target="#mQuitar" data-res="10" data-texto="HERRERA PABLO SEBASTIAN · R.J.P. 10150/2020">Quitar</button></td></tr>
-                    <tr><td>MEDINA SILVIA ROSANA<small class="d-block text-muted">OFICIAL AYUDANTE</small></td><td>20.678.901</td>
-                <td><a href="../resoluciones/ver--id-14.html">10933/2022</a></td>
-                <td class="small">LICENCIAS</td>
-                <td>10/12/2026</td><td class="num">$ 830.000,00</td><td class="num">$ 1.036.704,11</td>
+                <td class="text-end no-print"><button class="btn btn-link btn-sm text-secondary p-0" title="Quitar del grupo" aria-label="Quitar del grupo" data-bs-toggle="modal" data-bs-target="#mQuitar" data-res="10" data-texto="HERRERA PABLO SEBASTIAN · R.J.P. 10150/2020"><i class="bi bi-x-lg"></i></button></td></tr>
+                    <tr><td><span class="fw-semibold">MEDINA SILVIA ROSANA</span><small>DNI 20.678.901</small></td>
+                <td><a href="../resoluciones/ver--id-14.html">10933/2022</a><small>licencias</small></td>
+                <td class="num">$ 1.036.704,11<small>firmó 10/12/2026</small></td>
                 <td class="text-center">0 de 1</td>
-                <td class="num">$ 0,00</td><td class="num fw-semibold">$ 1.036.704,11</td>
-                <td class="num">$ 1.036.704,11</td>
+                <td class="num">$ 0,00</td>
+                <td class="num fw-semibold">$ 1.036.704,11</td>
                 <td><span class="badge text-bg-info">En curso</span></td>
-                <td class="text-end no-print"><button class="btn btn-outline-secondary btn-sm py-0" data-bs-toggle="modal" data-bs-target="#mQuitar" data-res="14" data-texto="MEDINA SILVIA ROSANA · R.J.P. 10933/2022">Quitar</button></td></tr>
+                <td class="text-end no-print"><button class="btn btn-link btn-sm text-secondary p-0" title="Quitar del grupo" aria-label="Quitar del grupo" data-bs-toggle="modal" data-bs-target="#mQuitar" data-res="14" data-texto="MEDINA SILVIA ROSANA · R.J.P. 10933/2022"><i class="bi bi-x-lg"></i></button></td></tr>
                         </tbody>
-        <tfoot><tr class="fw-bold"><td colspan="5">Total · 2 persona(s)</td><td class="num">$ 2.810.000,00</td><td class="num">$ 3.826.171,51</td><td></td><td class="num">$ 0,00</td><td class="num">$ 3.826.171,51</td><td class="num">$ 3.536.704,11</td><td colspan="2"></td></tr></tfoot>    </table></div>
+        <tfoot><tr class="fw-bold"><td colspan="2">Total · 2 persona(s)</td><td class="num">$ 3.826.171,51</td><td></td><td class="num">$ 0,00</td><td class="num">$ 3.826.171,51</td><td colspan="2"></td></tr></tfoot>    </table></div>
 </div>
 
+<div class="card shadow-sm mb-3">
+    <div class="card-header fw-semibold"><i class="bi bi-cash-stack"></i> Cuotas</div>
+    <div class="table-responsive"><table class="table align-middle mb-0">
+        <thead><tr><th>Cuota</th><th class="num">Personas</th><th class="num">Importe</th><th>Estado</th><th>Observaciones</th><th class="no-print"></th></tr></thead><tbody>
+                    <tr class="text-muted"><td class="fw-semibold">Cuota 1</td><td class="num">2</td><td class="num">$ 3.536.704,11</td>
+                <td><span class="badge text-bg-light border">Pendiente</span></td>
+                <td class="small"></td>
+                <td class="text-end no-print"></td></tr>
+                    <tr class="text-muted"><td class="fw-semibold">Cuota 2</td><td class="num">1</td><td class="num">$ 289.467,40</td>
+                <td><span class="badge text-bg-light border">Pendiente</span></td>
+                <td class="small"></td>
+                <td class="text-end no-print"></td></tr>
+                </tbody></table></div>
+    <div class="card-footer small text-muted">Las cuotas pendientes son una proyección con el saldo de cada persona y la cuota máxima de $ 2.500.000,00.</div></div>
 
     <div class="modal fade" id="mCuota" tabindex="-1" aria-label="Registrar pago de la cuota 1"><div class="modal-dialog"><form class="modal-content" method="post" action="guardar.html" autocomplete="off">
         <div class="modal-header py-2"><h2 class="modal-title h6">Registrar pago de la cuota 1</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-        <div class="modal-body"><input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="pagar_cuota"><input type="hidden" name="grupo_id" value="3">        <p>Se reparten <strong>$ 3.536.704,11</strong> entre <strong>2</strong> persona(s).
+        <div class="modal-body"><input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="accion" value="pagar_cuota"><input type="hidden" name="grupo_id" value="3">        <p>Se reparten <strong>$ 3.536.704,11</strong> entre <strong>2</strong> persona(s).
             1 termina(n) de cobrar con esta cuota y pasa(n) a Pagado.</p>
-        <label class="form-label">Fecha de pago <input type="date" class="form-control" name="fecha_pago" value="2026-12-22" max="2026-12-22" required></label>
+        <label class="form-label">Fecha de pago <input type="date" class="form-control" name="fecha_pago" value="2026-12-31" max="2026-12-31" required></label>
         <label class="form-label w-100">Observaciones <span class="text-muted">(opcional)</span><input class="form-control" name="observaciones" maxlength="500"></label>
     </div>
         <div class="modal-footer py-2"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Volver</button><button class="btn btn-success">Registrar cuota 1</button></div>
     </form></div></div>
     <div class="modal fade" id="mQuitar" tabindex="-1" aria-label="Quitar del grupo"><div class="modal-dialog"><form class="modal-content" method="post" action="guardar.html" autocomplete="off">
         <div class="modal-header py-2"><h2 class="modal-title h6">Quitar del grupo</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-        <div class="modal-body"><input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="quitar"><input type="hidden" name="grupo_id" value="3">        <input type="hidden" name="resolucion_id" data-recibe="res"><p class="fw-bold" data-recibe-texto></p>
+        <div class="modal-body"><input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="accion" value="quitar"><input type="hidden" name="grupo_id" value="3">        <input type="hidden" name="resolucion_id" data-recibe="res"><p class="fw-bold" data-recibe-texto></p>
         <p class="small">Vuelve a Pendiente y los intereses siguen corriendo. Solo se puede mientras el grupo no empezó a pagarse.</p>
         <label class="form-label w-100">Motivo <span class="text-danger">*</span><textarea class="form-control" name="motivo" rows="2" required></textarea></label>
     </div>

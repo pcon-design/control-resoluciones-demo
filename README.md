@@ -10,13 +10,13 @@ Sistema web para la **División Liquidación de Haberes / Sección Licencias** d
 
 ## Qué hace
 
-- **Resumen** con las resoluciones pendientes, en curso, pagadas, judicializadas y canceladas, agrupadas por concepto (licencias, actualizaciones, intereses, bonificación por retiro). Muestra el neto y los intereses que se acumulan por la demora en pagar.
+- **Resumen** con las resoluciones pendientes, en curso, pagadas, judicializadas y canceladas, agrupadas por concepto (licencias, actualizaciones, intereses, bonificación por retiro). Muestra el neto y los intereses que se acumulan por la demora en pagar. Los fallecidos van en un bloque aparte, porque se pagan a los herederos.
 - **Resoluciones**: alta y edición con el PDF escaneado, filtros por estado, año, situación del empleado, concepto y PDF, exportación a Excel e historial de cada cambio.
-- **Intereses**: se calculan a la fecha y quedan fijos cuando se paga o cuando se firma el acuerdo.
-- **Grupos de pago**: cuando hay fondos, se arma un grupo con los acuerdos firmados (expediente y R.J.P. propios) y se paga en cuotas con un tope por persona. Al completar su total, cada resolución pasa sola a *Pagado*. Una resolución con acuerdo no se puede judicializar ni pasar a otro grupo.
-- **Fallecidos**: herederos, cuenta judicial y control de la documentación (declaratoria, DNI, partidas, constancia). El pago queda bloqueado hasta que esté completa.
+- **Intereses**: se calculan a la fecha y quedan fijos cuando se paga o cuando se firma el acuerdo. Las resoluciones que solo ordenan pagar intereses toman el monto como base (ya pagada) y pagan únicamente el interés.
+- **Grupos de pago**: cuando hay fondos, se arma un grupo con los acuerdos firmados (expediente y R.J.P. propios) y se paga en cuotas, con o sin tope por persona. Cada grupo muestra sus cuotas pagadas y las que faltan. Al completar su total, cada resolución pasa sola a *Pagado*. Una resolución con acuerdo no se puede judicializar ni pasar a otro grupo.
+- **Fallecidos**: pestaña propia, herederos, cuenta judicial y control de la documentación (declaratoria, DNI, partidas, constancia). El pago queda bloqueado hasta que esté completa.
 - **Cálculos imprimibles** de licencias, actualización de licencias y bonificación por retiro, en una hoja A4.
-- **Resumen impreso** para elevar, con los montos pendientes con y sin acuerdo.
+- **Resumen impreso** para elevar: pendientes sin acuerdo, grupos con el detalle de cada cuota (pagada o pendiente) y fallecidos aparte.
 
 ## Capturas
 
@@ -25,6 +25,7 @@ Sistema web para la **División Liquidación de Haberes / Sección Licencias** d
 | ![Listado de resoluciones](capturas/03-resoluciones.jpg) | ![Ficha de una resolución](capturas/04-ficha.jpg) |
 | ![Grupo de pago](capturas/05-grupo.jpg) | ![Sucesión](capturas/06-sucesion.jpg) |
 | ![Cálculo de licencias](capturas/07-calculo.jpg) | ![Resumen impreso](capturas/08-resumen-impreso.jpg) |
+| ![Fallecidos](capturas/09-fallecidos.jpg) | |
 
 ## Tecnología
 
@@ -42,7 +43,7 @@ Se cargaron datos ficticios en el sistema real y se grabó cada pantalla como HT
 - responder la búsqueda de empleados por DNI;
 - mostrar un aviso en lugar de guardar.
 
-Los montos e intereses están calculados al 22/12/2026.
+Los montos e intereses están calculados al 31/12/2026.
 
 ---
 Desarrollado por Chino.

@@ -9,7 +9,7 @@
     <link href="../assets/css/estilos.css" rel="stylesheet">
 <link href="../assets/css/demo.css" rel="stylesheet">
 </head>
-<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 31/12/2026.</div>
 <nav class="navbar navbar-expand-lg barra">
     <div class="container-fluid">
         <a class="navbar-brand" href="../inicio.html">
@@ -36,7 +36,7 @@
                             <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
                             <li>
                                 <form method="post" action="../index.html" class="m-0">
-                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
                                 </form>
                             </li>
                         </ul>
@@ -94,45 +94,47 @@
 
 <div class="card shadow-sm mb-3">
     <div class="card-header fw-semibold"><i class="bi bi-people"></i> Resoluciones del grupo</div>
-    <div class="table-responsive"><table class="table table-hover align-middle mb-0">
-        <thead><tr><th>Apellido y nombre</th><th>DNI</th><th>Resolución</th><th>Concepto</th><th>Firmó el acuerdo</th><th class="num">Neto</th><th class="num">Total acordado</th><th class="text-center">Cuotas</th><th class="num">Pagado</th><th class="num">Saldo</th><th class="num">Próxima cuota</th><th>Estado</th></tr></thead>
+    <div class="table-responsive"><table class="table table-hover align-middle mb-0 tabla-grupo">
+        <thead><tr><th>Beneficiario</th><th>Resolución</th><th class="num">Total acordado</th><th class="text-center">Cuotas</th><th class="num">Pagado</th><th class="num">Saldo</th><th>Estado</th></tr></thead>
         <tbody>
-                    <tr><td>AGUERO CLAUDIA MARCELA<small class="d-block text-muted">SARGENTO ®</small></td><td>24.345.678</td>
-                <td><a href="../resoluciones/ver--id-11.html">10822/2022</a></td>
-                <td class="small">LICENCIAS</td>
-                <td>02/03/2026</td><td class="num">$ 760.000,00</td><td class="num">$ 938.277,26</td>
+                    <tr><td><span class="fw-semibold">AGUERO CLAUDIA MARCELA</span><small>DNI 24.345.678</small></td>
+                <td><a href="../resoluciones/ver--id-11.html">10822/2022</a><small>licencias</small></td>
+                <td class="num">$ 938.277,26<small>firmó 02/03/2026</small></td>
                 <td class="text-center">1 de 1</td>
-                <td class="num">$ 938.277,26</td><td class="num fw-semibold">$ 0,00</td>
-                <td class="num">—</td>
+                <td class="num">$ 938.277,26</td>
+                <td class="num fw-semibold">$ 0,00</td>
                 <td><span class="badge text-bg-success">Pagado</span></td>
                 </tr>
-                    <tr><td>FERREYRA JORGE OMAR<small class="d-block text-muted">COMISARIO MAYOR ®</small></td><td>18.444.555</td>
-                <td><a href="../resoluciones/ver--id-3.html">10233/2019</a></td>
-                <td class="small">BONIFICACION POR RETIRO</td>
-                <td>02/03/2026</td><td class="num">$ 980.000,00</td><td class="num">$ 1.385.639,45</td>
+                    <tr><td><span class="fw-semibold">FERREYRA JORGE OMAR</span><small>DNI 18.444.555</small></td>
+                <td><a href="../resoluciones/ver--id-3.html">10233/2019</a><small>bonificacion por retiro</small></td>
+                <td class="num">$ 1.385.639,45<small>firmó 02/03/2026</small></td>
                 <td class="text-center">2 de 2</td>
-                <td class="num">$ 1.385.639,45</td><td class="num fw-semibold">$ 0,00</td>
-                <td class="num">—</td>
+                <td class="num">$ 1.385.639,45</td>
+                <td class="num fw-semibold">$ 0,00</td>
                 <td><span class="badge text-bg-success">Pagado</span></td>
                 </tr>
                         </tbody>
-        <tfoot><tr class="fw-bold"><td colspan="5">Total · 2 persona(s)</td><td class="num">$ 1.740.000,00</td><td class="num">$ 2.323.916,71</td><td></td><td class="num">$ 2.323.916,71</td><td class="num">$ 0,00</td><td class="num"></td><td colspan="2"></td></tr></tfoot>    </table></div>
+        <tfoot><tr class="fw-bold"><td colspan="2">Total · 2 persona(s)</td><td class="num">$ 2.323.916,71</td><td></td><td class="num">$ 2.323.916,71</td><td class="num">$ 0,00</td><td colspan="2"></td></tr></tfoot>    </table></div>
 </div>
 
 <div class="card shadow-sm mb-3">
-    <div class="card-header fw-semibold"><i class="bi bi-cash-stack"></i> Cuotas pagadas</div>
+    <div class="card-header fw-semibold"><i class="bi bi-cash-stack"></i> Cuotas</div>
     <div class="table-responsive"><table class="table align-middle mb-0">
-        <thead><tr><th>Cuota</th><th>Fecha de pago</th><th class="num">Personas</th><th class="num">Monto</th><th>Observaciones</th><th>Cargó</th><th class="no-print"></th></tr></thead><tbody>
-                    <tr><td>1</td><td>15/05/2026</td><td class="num">2</td><td class="num">$ 1.938.277,26</td><td>Depositado por Tesorería</td><td>demo</td>
+        <thead><tr><th>Cuota</th><th class="num">Personas</th><th class="num">Importe</th><th>Estado</th><th>Observaciones</th><th class="no-print"></th></tr></thead><tbody>
+                    <tr class=""><td class="fw-semibold">Cuota 1</td><td class="num">2</td><td class="num">$ 1.938.277,26</td>
+                <td><span class="badge text-bg-success">Pagada</span> el 15/05/2026</td>
+                <td class="small">Depositado por Tesorería</td>
                 <td class="text-end no-print"></td></tr>
-                    <tr><td>2</td><td>15/06/2026</td><td class="num">1</td><td class="num">$ 385.639,45</td><td></td><td>demo</td>
+                    <tr class=""><td class="fw-semibold">Cuota 2</td><td class="num">1</td><td class="num">$ 385.639,45</td>
+                <td><span class="badge text-bg-success">Pagada</span> el 15/06/2026</td>
+                <td class="small"></td>
                 <td class="text-end no-print"><button class="btn btn-outline-danger btn-sm py-0" data-bs-toggle="modal" data-bs-target="#mAnular">Anular</button></td></tr>
                 </tbody></table></div>
-</div>
+    </div>
 
     <div class="modal fade" id="mAnular" tabindex="-1" aria-label="Anular la cuota 2"><div class="modal-dialog"><form class="modal-content" method="post" action="guardar.html" autocomplete="off">
         <div class="modal-header py-2"><h2 class="modal-title h6">Anular la cuota 2</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-        <div class="modal-body"><input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="anular_cuota"><input type="hidden" name="grupo_id" value="1">        <p>Se borran los pagos de la cuota 2 ($ 385.639,45, 1 persona/s). Las que habían quedado Pagadas vuelven a En curso.</p>
+        <div class="modal-body"><input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="accion" value="anular_cuota"><input type="hidden" name="grupo_id" value="1">        <p>Se borran los pagos de la cuota 2 ($ 385.639,45, 1 persona/s). Las que habían quedado Pagadas vuelven a En curso.</p>
         <label class="form-label w-100">Motivo <span class="text-danger">*</span><textarea class="form-control" name="motivo" rows="2" required></textarea></label>
     </div>
         <div class="modal-footer py-2"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Volver</button><button class="btn btn-danger">Anular cuota</button></div>
