@@ -9,7 +9,7 @@
     <link href="../assets/css/estilos.css" rel="stylesheet">
 <link href="../assets/css/demo.css" rel="stylesheet">
 </head>
-<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 31/12/2026.</div>
 <nav class="navbar navbar-expand-lg barra">
     <div class="container-fluid">
         <a class="navbar-brand" href="../inicio.html">
@@ -36,7 +36,7 @@
                             <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
                             <li>
                                 <form method="post" action="../index.html" class="m-0">
-                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
                                 </form>
                             </li>
                         </ul>
@@ -62,7 +62,7 @@
     El pago se habilita cuando están los herederos, la cuenta judicial y toda la documentación.</div>
 
 <form method="post" enctype="multipart/form-data" autocomplete="off" id="formSucesion" class="formulario">
-    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">    <div class="card shadow-sm mb-3">
+    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">    <div class="card shadow-sm mb-3">
         <div class="card-header fw-semibold"><i class="bi bi-people"></i> Herederos</div>
         <div class="card-body">
             <table class="tabla-carga"><thead><tr><th>Apellido y nombre</th><th style="width:13%">DNI</th><th style="width:14%">Parentesco</th><th style="width:16%">Teléfono</th><th style="width:21%">Correo electrónico</th><th></th></tr></thead>
@@ -99,23 +99,23 @@
                     <table class="tabla-carga tabla-docs"><thead><tr><th>Documento</th><th style="width:22%">Estado</th><th style="width:20%">Fecha</th><th style="width:30%">PDF <span class="fw-normal">(opcional)</span></th></tr></thead><tbody>
                                             <tr><td>Declaratoria de herederos</td>
                             <td><select class="form-select" name="doc_estado[DECLARATORIA]" data-doc aria-label="Estado: Declaratoria de herederos"><option value="PENDIENTE" selected>Pendiente</option><option value="PRESENTADO" >Presentado</option></select></td>
-                            <td><input type="date" class="form-control" name="doc_fecha[DECLARATORIA]" value="" max="2026-12-22" aria-label="Fecha: Declaratoria de herederos"></td>
+                            <td><input type="date" class="form-control" name="doc_fecha[DECLARATORIA]" value="" max="2026-12-31" aria-label="Fecha: Declaratoria de herederos"></td>
                             <td><input type="file" class="form-control" name="doc_pdf[DECLARATORIA]" accept="application/pdf,.pdf" aria-label="PDF: Declaratoria de herederos"></td></tr>
                                             <tr><td>Copia de DNI de los herederos</td>
                             <td><select class="form-select" name="doc_estado[DNI]" data-doc aria-label="Estado: Copia de DNI de los herederos"><option value="PENDIENTE" >Pendiente</option><option value="PRESENTADO" selected>Presentado</option></select></td>
-                            <td><input type="date" class="form-control" name="doc_fecha[DNI]" value="2026-10-05" max="2026-12-22" aria-label="Fecha: Copia de DNI de los herederos"></td>
+                            <td><input type="date" class="form-control" name="doc_fecha[DNI]" value="2026-10-05" max="2026-12-31" aria-label="Fecha: Copia de DNI de los herederos"></td>
                             <td><input type="file" class="form-control" name="doc_pdf[DNI]" accept="application/pdf,.pdf" aria-label="PDF: Copia de DNI de los herederos"></td></tr>
                                             <tr><td>Partida de nacimiento</td>
                             <td><select class="form-select" name="doc_estado[NACIMIENTO]" data-doc aria-label="Estado: Partida de nacimiento"><option value="PENDIENTE" >Pendiente</option><option value="PRESENTADO" selected>Presentado</option><option value="NO_CORRESPONDE" >No corresponde</option></select></td>
-                            <td><input type="date" class="form-control" name="doc_fecha[NACIMIENTO]" value="2026-10-05" max="2026-12-22" aria-label="Fecha: Partida de nacimiento"></td>
+                            <td><input type="date" class="form-control" name="doc_fecha[NACIMIENTO]" value="2026-10-05" max="2026-12-31" aria-label="Fecha: Partida de nacimiento"></td>
                             <td><input type="file" class="form-control" name="doc_pdf[NACIMIENTO]" accept="application/pdf,.pdf" aria-label="PDF: Partida de nacimiento"></td></tr>
                                             <tr><td>Partida de casamiento</td>
                             <td><select class="form-select" name="doc_estado[CASAMIENTO]" data-doc aria-label="Estado: Partida de casamiento"><option value="PENDIENTE" >Pendiente</option><option value="PRESENTADO" selected>Presentado</option><option value="NO_CORRESPONDE" >No corresponde</option></select></td>
-                            <td><input type="date" class="form-control" name="doc_fecha[CASAMIENTO]" value="2026-10-05" max="2026-12-22" aria-label="Fecha: Partida de casamiento"></td>
+                            <td><input type="date" class="form-control" name="doc_fecha[CASAMIENTO]" value="2026-10-05" max="2026-12-31" aria-label="Fecha: Partida de casamiento"></td>
                             <td><input type="file" class="form-control" name="doc_pdf[CASAMIENTO]" accept="application/pdf,.pdf" aria-label="PDF: Partida de casamiento"></td></tr>
                                             <tr><td>Constancia de cuenta judicial</td>
                             <td><select class="form-select" name="doc_estado[CUENTA_JUDICIAL]" data-doc aria-label="Estado: Constancia de cuenta judicial"><option value="PENDIENTE" selected>Pendiente</option><option value="PRESENTADO" >Presentado</option></select></td>
-                            <td><input type="date" class="form-control" name="doc_fecha[CUENTA_JUDICIAL]" value="" max="2026-12-22" aria-label="Fecha: Constancia de cuenta judicial"></td>
+                            <td><input type="date" class="form-control" name="doc_fecha[CUENTA_JUDICIAL]" value="" max="2026-12-31" aria-label="Fecha: Constancia de cuenta judicial"></td>
                             <td><input type="file" class="form-control" name="doc_pdf[CUENTA_JUDICIAL]" accept="application/pdf,.pdf" aria-label="PDF: Constancia de cuenta judicial"></td></tr>
                                         </tbody></table>
                     <div class="form-text">Al marcar Presentado se pone la fecha de hoy; se puede cambiar. Si adjunta un PDF, el documento queda como presentado.</div>
@@ -158,7 +158,7 @@
     document.addEventListener('change', e => {
         if (!e.target.matches('[data-doc]')) return;
         const fecha = e.target.closest('tr').querySelector('[type=date]');
-        if (e.target.value === 'PRESENTADO') { if (!fecha.value) fecha.value = '2026-12-22'; } else fecha.value = '';
+        if (e.target.value === 'PRESENTADO') { if (!fecha.value) fecha.value = '2026-12-31'; } else fecha.value = '';
     });
 })();
 </script>

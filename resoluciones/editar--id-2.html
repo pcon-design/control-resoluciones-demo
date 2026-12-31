@@ -9,7 +9,7 @@
     <link href="../assets/css/estilos.css" rel="stylesheet">
 <link href="../assets/css/demo.css" rel="stylesheet">
 </head>
-<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 31/12/2026.</div>
 <nav class="navbar navbar-expand-lg barra">
     <div class="container-fluid">
         <a class="navbar-brand" href="../inicio.html">
@@ -36,7 +36,7 @@
                             <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
                             <li>
                                 <form method="post" action="../index.html" class="m-0">
-                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
                                 </form>
                             </li>
                         </ul>
@@ -60,7 +60,7 @@
 
     
 <form method="post" enctype="multipart/form-data" autocomplete="off" id="formResolucion" class="formulario">
-    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">    <div class="row g-3">
+    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">    <div class="row g-3">
         <div class="col-xl-8">
             <div class="card shadow-sm mb-3">
                 <div class="card-header py-2 fw-semibold"><i class="bi bi-person"></i> Beneficiario</div>
@@ -91,11 +91,13 @@
             <div class="card shadow-sm mb-3">
                 <div class="card-header py-2 fw-semibold"><i class="bi bi-credit-card"></i> Importes</div>
                 <div class="card-body row g-3">
-                    <div class="col-12"><div class="alert alert-info py-2 mb-0 small">Está en curso o ya tiene un pago registrado: los importes no se pueden cambiar.</div></div>                    <div class="col-12"><label class="form-label" for="monto_resolucion">Monto resolución ($) <span class="text-danger">*</span></label><input type="text" class="form-control" id="monto_resolucion" name="monto_resolucion" value="1.730.000,00" required inputmode="decimal" readonly></div>                    <div class="col-12"><label class="form-label" for="deuda">Deuda a descontar ($)</label><input type="text" class="form-control" id="deuda" name="deuda" value="0,00" inputmode="decimal" readonly></div>                    <div class="col-6"><label class="form-label" for="porcentaje_intereses">% interés anual</label><input type="text" class="form-control" id="porcentaje_intereses" name="porcentaje_intereses" value="6" inputmode="decimal" readonly></div>                </div>
+                    <div class="col-12"><div class="alert alert-info py-2 mb-0 small">Está en curso o ya tiene un pago registrado: los importes no se pueden cambiar.</div></div>                    <div class="col-12"><div class="alert alert-info py-2 mb-0 small" id="avisoIntereses" hidden><i class="bi bi-percent"></i> Resolución de intereses: cargue como monto la <strong>base</strong> que ya se pagó. Se paga solo el interés desde la fecha de la resolución.</div></div>
+                    <div class="col-12"><label class="form-label" for="monto_resolucion"><span id="lblMonto">Monto resolución</span> ($) <span class="text-danger">*</span></label><input type="text" class="form-control" id="monto_resolucion" name="monto_resolucion" value="1.730.000,00" required inputmode="decimal" readonly></div>                    <div class="col-12" id="cajaDeuda"><div class="w-100"><label class="form-label" for="deuda">Deuda a descontar ($)</label><input type="text" class="form-control" id="deuda" name="deuda" value="0,00" inputmode="decimal" readonly></div></div>
+                    <div class="col-6"><label class="form-label" for="porcentaje_intereses">% interés anual</label><input type="text" class="form-control" id="porcentaje_intereses" name="porcentaje_intereses" value="6" inputmode="decimal" readonly></div>                </div>
                 <dl class="calculo mb-0">
-                    <div class="fuerte"><dt>Neto a cobrar</dt><dd id="cNeto"></dd></div>
-                    <div><dt>Intereses al 22/12/2026 <span id="cDias"></span></dt><dd id="cInteres"></dd></div>
-                    <div class="fuerte"><dt>Neto con intereses</dt><dd id="cTotal"></dd></div>
+                    <div class="fuerte"><dt id="lNeto">Neto a cobrar</dt><dd id="cNeto"></dd></div>
+                    <div><dt>Intereses al 31/12/2026 <span id="cDias"></span></dt><dd id="cInteres"></dd></div>
+                    <div class="fuerte"><dt id="lTotal">Neto con intereses</dt><dd id="cTotal"></dd></div>
                 </dl>
             </div>
 
@@ -114,7 +116,7 @@
         </div>
     </div>
 
-    <datalist id="listaJerarquias"><option value="COMISARIO ®"><option value="AGENTE"><option value="SUBCOMISARIO ®"><option value="OFICIAL PRINCIPAL"><option value="COMISARIO INSPECTOR ®"><option value="CABO PRIMERO"><option value="SARGENTO ®"><option value="COMISARIO MAYOR ®"><option value="SARGENTO AYUDANTE ®"><option value="OFICIAL AYUDANTE"><option value="COMISARIO GENERAL ®"><option value="CABO ®"></datalist>
+    <datalist id="listaJerarquias"><option value="COMISARIO ®"><option value="AGENTE"><option value="SUBCOMISARIO ®"><option value="SARGENTO ®"><option value="COMISARIO MAYOR ®"><option value="SARGENTO AYUDANTE ®"><option value="OFICIAL AYUDANTE"><option value="COMISARIO GENERAL ®"><option value="CABO ®"><option value="OFICIAL PRINCIPAL"><option value="COMISARIO INSPECTOR ®"><option value="CABO PRIMERO"></datalist>
     <datalist id="listaConceptos"><option value="LICENCIAS"><option value="ACTUALIZACION DE LICENCIAS"><option value="BONIFICACION POR RETIRO"><option value="ACTUALIZACION BONIFICACION POR RETIRO"><option value="INTERESES POR LICENCIAS"><option value="INTERESES"></datalist>
 </form>
 </main>
@@ -130,18 +132,25 @@
 (() => {
     const $ = id => document.getElementById(id);
     const esAlta = false;
-    const hoy = '2026-12-22';
+    const hoy = '2026-12-31';
 
     // ---- Cálculos en vivo (misma fórmula que la planilla) ----
     const calcular = () => {
-        const neto = Math.round((aNumero($('monto_resolucion').value) - aNumero($('deuda').value)) * 100) / 100;
+        const soloInt = /^\s*INTERES/i.test($('detalle_concepto').value);
+        $('cajaDeuda').hidden = soloInt;   // las de intereses no llevan deuda
+        const neto = Math.round((aNumero($('monto_resolucion').value) - (soloInt ? 0 : aNumero($('deuda').value))) * 100) / 100;
         const dias = diasEntre($('fecha_resolucion').value, hoy);
         const interes = neto > 0 ? neto * (aNumero($('porcentaje_intereses').value) / 100 / 365) * dias : 0;
         $('cNeto').textContent = fmtMoneda(neto);
         $('cNeto').classList.toggle('text-danger', neto < 0);
         $('cDias').textContent = dias ? `(${dias} días)` : '';
         $('cInteres').textContent = fmtMoneda(interes);
-        $('cTotal').textContent = fmtMoneda(neto + interes);
+        // Concepto INTERESES: el monto es la base (ya pagada), se paga solo el interés
+        $('avisoIntereses').hidden = !soloInt;
+        $('lblMonto').textContent = soloInt ? 'Monto base' : 'Monto resolución';
+        $('lNeto').textContent = soloInt ? 'Base de cálculo' : 'Neto a cobrar';
+        $('lTotal').textContent = soloInt ? 'A pagar (solo intereses)' : 'Neto con intereses';
+        $('cTotal').textContent = fmtMoneda((soloInt ? 0 : neto) + interes);
     };
     $('formResolucion').addEventListener('input', calcular);
     calcular();

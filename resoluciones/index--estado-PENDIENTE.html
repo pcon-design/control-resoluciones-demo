@@ -9,7 +9,7 @@
     <link href="../assets/css/estilos.css" rel="stylesheet">
 <link href="../assets/css/demo.css" rel="stylesheet">
 </head>
-<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 31/12/2026.</div>
 <nav class="navbar navbar-expand-lg barra">
     <div class="container-fluid">
         <a class="navbar-brand" href="../inicio.html">
@@ -36,7 +36,7 @@
                             <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
                             <li>
                                 <form method="post" action="../index.html" class="m-0">
-                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
                                 </form>
                             </li>
                         </ul>
@@ -58,12 +58,16 @@
         <div class="d-flex gap-2 no-print"><a href="resoluciones.xlsx" class="btn btn-outline-secondary"><i class="bi bi-file-earmark-excel"></i> Exportar a Excel</a><a href="nueva.html" class="btn btn-primary"><i class="bi bi-plus-lg"></i> Nueva resolución</a></div>
     </div>
 
-    <form class="card shadow-sm mb-3" method="get" id="filtros" data-demo-base="resoluciones/index.php">
+    <ul class="nav nav-tabs pestanas mb-0 no-print">
+    <li class="nav-item"><a class="nav-link active" href="index--estado-PENDIENTE.html">Todas</a></li>
+    <li class="nav-item"><a class="nav-link " href="index--empleado-FALLECIDO_estado-PENDIENTE.html"><i class="bi bi-people"></i> Fallecidos <span class="badge text-bg-secondary">2</span></a></li>
+</ul>
+<form class="card shadow-sm mb-3 con-pestanas" method="get" id="filtros" data-demo-base="resoluciones/index.php">
 <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center">
-    <span class="fw-semibold"><strong id="cantidad">9</strong> resoluciones</span>
+    <span class="fw-semibold"><strong id="cantidad">10</strong> resoluciones</span>
     <span class="d-flex flex-wrap gap-2">
-                <span class="dato">Neto: <strong>$ 4.575.000,00</strong></span>
-        <span class="dato">Con intereses: <strong>$ 5.488.204,11</strong></span>
+                <span class="dato">Neto: <strong>$ 4.915.000,00</strong></span>
+        <span class="dato">Con intereses: <strong>$ 5.948.002,73</strong></span>
     </span>
 </div>
 <div class="card-body row g-2 align-items-end no-print">
@@ -103,8 +107,8 @@
                     <td class="num">$ 265.000,00</td>
                     <td class="num"><span class="text-muted">—</span></td>
                     <td class="num ">$ 265.000,00</td>
-                    <td class="num">$ 285.169,04</td>
-                    <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-20.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
+                    <td class="num">$ 285.561,10</td>
+                                        <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-20.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
                 </tr>
                             <tr class="">
                     <td class="no-tachar"><a class="enlace" href="ver--id-19.html">11311/2025</a><small>06/05/2025</small></td>
@@ -116,8 +120,8 @@
                     <td class="num">$ 450.000,00</td>
                     <td class="num"><span class="text-muted">—</span></td>
                     <td class="num ">$ 450.000,00</td>
-                    <td class="num">$ 494.013,70</td>
-                    <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-19.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
+                    <td class="num">$ 494.679,45</td>
+                                        <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-19.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
                 </tr>
                             <tr class="">
                     <td class="no-tachar"><a class="enlace" href="ver--id-18.html">11230/2025</a><small>11/02/2025</small></td>
@@ -128,9 +132,9 @@
                     <td class="concepto">INTERESES</td>
                     <td class="num">$ 380.000,00</td>
                     <td class="num"><span class="text-muted">—</span></td>
-                    <td class="num ">$ 380.000,00</td>
-                    <td class="num">$ 422.414,25</td>
-                    <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-18.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
+                    <td class="num ">$ 380.000,00<small title="Resolución de intereses: el monto base ya se pagó">base · solo intereses</small></td>
+                    <td class="num">$ 42.976,44</td>
+                                        <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-18.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
                 </tr>
                             <tr class="">
                     <td class="no-tachar"><a class="enlace" href="ver--id-17.html">11105/2024</a><small>22/07/2024</small></td>
@@ -142,9 +146,22 @@
                     <td class="num">$ 615.000,00</td>
                     <td class="num"><span class="text-muted">—</span></td>
                     <td class="num ">$ 615.000,00</td>
-                    <td class="num">$ 704.267,67</td>
-                    <td class="no-tachar"><a class="boton-pdf" href="../assets/demo/resolucion_demo.pdf" target="_blank" title="Ver PDF" aria-label="Ver PDF"><i class="bi bi-file-earmark-pdf"></i></a>
+                    <td class="num">$ 705.177,53</td>
+                                        <td class="no-tachar"><a class="boton-pdf" href="../assets/demo/resolucion_demo.pdf" target="_blank" title="Ver PDF" aria-label="Ver PDF"><i class="bi bi-file-earmark-pdf"></i></a>
                         </td>
+                </tr>
+                            <tr class="">
+                    <td class="no-tachar"><a class="enlace" href="ver--id-21.html">11188/2024</a><small>20/05/2024</small></td>
+                    <td class="no-tachar"><span class="badge text-bg-warning">Pendiente</span></td>
+                    <td>14.321.987</td>
+                    <td>BRAVO OSCAR ALFREDO<small>SARGENTO ®</small></td>
+                    <td>18/04/2023<small>Fallecimiento</small></td>
+                    <td class="concepto">LICENCIAS</td>
+                    <td class="num">$ 720.000,00</td>
+                    <td class="num"><span class="text-muted">—</span></td>
+                    <td class="num ">$ 720.000,00</td>
+                    <td class="num">$ 833.030,14</td>
+                                        <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-21.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
                 </tr>
                             <tr class="">
                     <td class="no-tachar"><a class="enlace" href="ver--id-16.html">11020/2024</a><small>04/03/2024</small></td>
@@ -156,8 +173,8 @@
                     <td class="num">$ 290.000,00</td>
                     <td class="num"><span class="text-muted">—</span></td>
                     <td class="num ">$ 290.000,00</td>
-                    <td class="num">$ 338.767,67</td>
-                    <td class="no-tachar"><a class="boton-pdf" href="../assets/demo/resolucion_demo.pdf" target="_blank" title="Ver PDF" aria-label="Ver PDF"><i class="bi bi-file-earmark-pdf"></i></a>
+                    <td class="num">$ 339.196,71</td>
+                                        <td class="no-tachar"><a class="boton-pdf" href="../assets/demo/resolucion_demo.pdf" target="_blank" title="Ver PDF" aria-label="Ver PDF"><i class="bi bi-file-earmark-pdf"></i></a>
                         </td>
                 </tr>
                             <tr class="">
@@ -170,8 +187,8 @@
                     <td class="num">$ 1.250.000,00</td>
                     <td class="num"><span class="text-muted">—</span></td>
                     <td class="num ">$ 1.250.000,00</td>
-                    <td class="num">$ 1.539.109,59</td>
-                    <td class="no-tachar"><a class="boton-pdf" href="../assets/demo/resolucion_demo.pdf" target="_blank" title="Ver PDF" aria-label="Ver PDF"><i class="bi bi-file-earmark-pdf"></i></a>
+                    <td class="num">$ 1.540.958,90</td>
+                                        <td class="no-tachar"><a class="boton-pdf" href="../assets/demo/resolucion_demo.pdf" target="_blank" title="Ver PDF" aria-label="Ver PDF"><i class="bi bi-file-earmark-pdf"></i></a>
                         </td>
                 </tr>
                             <tr class="">
@@ -184,8 +201,8 @@
                     <td class="num">$ 540.000,00</td>
                     <td class="num"><span class="text-muted">—</span></td>
                     <td class="num ">$ 540.000,00</td>
-                    <td class="num">$ 666.226,85</td>
-                    <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-13.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
+                    <td class="num">$ 667.025,75</td>
+                                        <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-13.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
                 </tr>
                             <tr class="">
                     <td class="no-tachar"><a class="enlace" href="ver--id-4.html">10305/2022</a><small>22/03/2022</small></td>
@@ -197,8 +214,8 @@
                     <td class="num">$ 420.000,00</td>
                     <td class="num"><span class="text-muted">—</span></td>
                     <td class="num ">$ 420.000,00</td>
-                    <td class="num">$ 539.855,34</td>
-                    <td class="no-tachar"><a class="boton-pdf" href="../assets/demo/resolucion_demo.pdf" target="_blank" title="Ver PDF" aria-label="Ver PDF"><i class="bi bi-file-earmark-pdf"></i></a>
+                    <td class="num">$ 540.476,71</td>
+                                        <td class="no-tachar"><a class="boton-pdf" href="../assets/demo/resolucion_demo.pdf" target="_blank" title="Ver PDF" aria-label="Ver PDF"><i class="bi bi-file-earmark-pdf"></i></a>
                         </td>
                 </tr>
                             <tr class="">
@@ -211,8 +228,8 @@
                     <td class="num">$ 365.000,00</td>
                     <td class="num"><span class="text-muted">—</span></td>
                     <td class="num ">$ 365.000,00</td>
-                    <td class="num">$ 498.380,00</td>
-                    <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-7.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
+                    <td class="num">$ 498.920,00</td>
+                                        <td class="no-tachar"><a class="boton-pdf sin-pdf" href="ver--id-7.html#pdf" title="Sin PDF" aria-label="Sin PDF: abrir la ficha para cargarlo"><i class="bi bi-file-earmark"></i></a></td>
                 </tr>
                                     </tbody>
         </table>
