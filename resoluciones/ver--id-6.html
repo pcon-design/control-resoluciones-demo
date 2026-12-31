@@ -9,7 +9,7 @@
     <link href="../assets/css/estilos.css" rel="stylesheet">
 <link href="../assets/css/demo.css" rel="stylesheet">
 </head>
-<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 31/12/2026.</div>
 <nav class="navbar navbar-expand-lg barra">
     <div class="container-fluid">
         <a class="navbar-brand" href="../inicio.html">
@@ -36,7 +36,7 @@
                             <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
                             <li>
                                 <form method="post" action="../index.html" class="m-0">
-                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
                                 </form>
                             </li>
                         </ul>
@@ -65,11 +65,11 @@
             <div class="card-header py-2 d-flex justify-content-between align-items-center"><span class="fw-semibold">Estado</span><span class="badge text-bg-warning">Pendiente</span></div>
             <div class="card-body">
                 <table class="table table-sm tabla-calculo">
-                    <tr><td>Monto resolución</td><td class="num">$ 1.250.000,00</td></tr>
+                                        <tr><td>Monto resolución</td><td class="num">$ 1.250.000,00</td></tr>
                     <tr><td>Deuda</td><td class="num">$ 0,00</td></tr>
                     <tr class="fw-bold"><td>Neto a cobrar</td><td class="num ">$ 1.250.000,00</td></tr>
-                                            <tr><td>Intereses <span class="text-muted">(1407 días)</span></td><td class="num">$ 289.109,59</td></tr>
-                        <tr><td>Neto con intereses</td><td class="num">$ 1.539.109,59</td></tr>
+                                                                <tr><td>Intereses <span class="text-muted">(1416 días)</span></td><td class="num">$ 290.958,90</td></tr>
+                        <tr><td>Neto con intereses</td><td class="num">$ 1.540.958,90</td></tr>
                                                         </table>
                                                     <div class="alert alert-warning py-2 small mb-2"><i class="bi bi-lock"></i> <strong>Pago bloqueado.</strong> Falta documentación de la sucesión (<a href="#sucesion">ver</a>).</div>
                                                                                 <button class="btn btn-outline-dark btn-sm w-100 mb-2" data-bs-toggle="modal" data-bs-target="#mJudicial"><i class="bi bi-bank"></i> Marcar judicializado</button>                <button class="btn btn-outline-secondary btn-sm w-100" data-bs-toggle="modal" data-bs-target="#mEstado"><i class="bi bi-flag"></i> Cambiar estado</button>                            </div>
@@ -80,7 +80,7 @@
             <div class="card-body">
                                     <a class="btn btn-outline-danger btn-sm w-100" href="../assets/demo/resolucion_demo.pdf" target="_blank"><i class="bi bi-eye"></i> Ver PDF</a>
                                                     <form method="post" enctype="multipart/form-data" action="subir_pdf.html" class="input-group input-group-sm mt-2">
-                        <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="id" value="6">
+                        <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="id" value="6">
                         <input type="file" class="form-control" name="pdf" accept="application/pdf,.pdf" required aria-label="Archivo PDF">
                         <button class="btn btn-outline-primary">Reemplazar</button>
                     </form>
@@ -150,9 +150,9 @@
         <div class="card shadow-sm mb-3">
             <div class="card-header py-2 fw-semibold"><i class="bi bi-clock-history"></i> Historial</div>
             <ul class="list-group list-group-flush small">
-                                    <li class="list-group-item py-2"><span class="text-muted">22/12/2026 12:39 · demo</span> · <strong>PDF adjuntado</strong>
+                                    <li class="list-group-item py-2"><span class="text-muted">31/12/2026 01:06 · demo</span> · <strong>PDF adjuntado</strong>
                                                 </li>
-                                <li class="list-group-item py-2 text-muted">Importada de la planilla el 22/12/2026</li>
+                                <li class="list-group-item py-2 text-muted">Importada de la planilla el 31/12/2026</li>
             </ul>
         </div>
     </div>
@@ -161,9 +161,9 @@
     <div class="modal fade" id="mPago" tabindex="-1" aria-label="Registrar pago"><div class="modal-dialog ">
         <form class="modal-content" method="post" enctype="multipart/form-data" action="../pagos/guardar.html" autocomplete="off">
             <div class="modal-header py-2"><h2 class="modal-title h6">Registrar pago</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-            <div class="modal-body"><input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="pagar"><input type="hidden" name="id" value="6">        <label class="form-label w-100">Monto pagado ($) <input class="form-control" name="monto" inputmode="decimal" value="1.539.109,59" required></label>
-        <div class="d-flex flex-wrap gap-1 mb-3"><button type="button" class="btn btn-outline-secondary btn-sm" data-monto="1.539.109,59" data-con-intereses>Con intereses: $ 1.539.109,59</button> <button type="button" class="btn btn-outline-secondary btn-sm" data-monto="1.250.000,00">Neto: $ 1.250.000,00</button> </div>
-        <label class="form-label">Fecha de pago <input type="date" class="form-control" name="fecha_pago" value="2026-12-22" max="2026-12-22" required></label>
+            <div class="modal-body"><input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="accion" value="pagar"><input type="hidden" name="id" value="6">        <label class="form-label w-100">Monto pagado ($) <input class="form-control" name="monto" inputmode="decimal" value="1.540.958,90" required></label>
+        <div class="d-flex flex-wrap gap-1 mb-3"><button type="button" class="btn btn-outline-secondary btn-sm" data-monto="1.540.958,90" data-con-intereses>Con intereses: $ 1.540.958,90</button> <button type="button" class="btn btn-outline-secondary btn-sm" data-monto="1.250.000,00">Neto: $ 1.250.000,00</button> </div>
+        <label class="form-label">Fecha de pago <input type="date" class="form-control" name="fecha_pago" value="2026-12-31" max="2026-12-31" required></label>
 <label class="form-label w-100">Comentario <span class="text-muted">(opcional)</span>
     <textarea class="form-control" name="observaciones_pago" rows="2" maxlength="1000"></textarea></label>
         <div class="form-text">La resolución pasa a estado Pagado y el monto queda fijo.</div>
@@ -173,18 +173,18 @@
     <div class="modal fade" id="mGrupo" tabindex="-1" aria-label="Agregar a un grupo de pago"><div class="modal-dialog ">
         <form class="modal-content" method="post" enctype="multipart/form-data" action="../grupos/guardar.html" autocomplete="off">
             <div class="modal-header py-2"><h2 class="modal-title h6">Agregar a un grupo de pago</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-            <div class="modal-body"><input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="agregar"><input type="hidden" name="id" value="6">                    <label class="form-label w-100">Grupo <select class="form-select" name="grupo_id" required>
+            <div class="modal-body"><input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="accion" value="agregar"><input type="hidden" name="id" value="6">                    <label class="form-label w-100">Grupo <select class="form-select" name="grupo_id" required>
                 <option value="3">Grupo 7/2026 · cuota de hasta $ 2.500.000,00</option>            </select></label>
-            <label class="form-label">Fecha del acuerdo <input type="date" class="form-control" name="fecha" value="2026-12-22" max="2026-12-22" required></label>
+            <label class="form-label">Fecha del acuerdo <input type="date" class="form-control" name="fecha" value="2026-12-31" max="2026-12-31" required></label>
             <input type="hidden" name="ids[]" value="6"><input type="hidden" name="volver" value="resolucion">
-            <div class="form-text">El monto queda fijo el día que firma el acuerdo: neto + intereses hasta esa fecha (a hoy serían $ 1.539.109,59). Después no puede judicializarse ni pasar a otro grupo.</div>
+            <div class="form-text">El monto queda fijo el día que firma el acuerdo: neto + intereses hasta esa fecha (a hoy serían $ 1.540.958,90). Después no puede judicializarse ni pasar a otro grupo.</div>
             </div>
             <div class="modal-footer py-2"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Volver</button><button class="btn btn-primary">Agregar al grupo</button></div>
         </form></div></div>
     <div class="modal fade" id="mJudicial" tabindex="-1" aria-label="Marcar como judicializado"><div class="modal-dialog ">
         <form class="modal-content" method="post" enctype="multipart/form-data" action="estado.html" autocomplete="off">
             <div class="modal-header py-2"><h2 class="modal-title h6">Marcar como judicializado</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-            <div class="modal-body"><input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="judicializar"><input type="hidden" name="id" value="6">            <label class="form-label w-100">Observación (opcional)<textarea class="form-control" name="motivo" rows="2" maxlength="1000" ></textarea></label>
+            <div class="modal-body"><input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="accion" value="judicializar"><input type="hidden" name="id" value="6">            <label class="form-label w-100">Observación (opcional)<textarea class="form-control" name="motivo" rows="2" maxlength="1000" ></textarea></label>
         <div class="form-text">Se bloquean los pagos.</div>
     </div>
             <div class="modal-footer py-2"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Volver</button><button class="btn btn-dark">Marcar judicializado</button></div>
@@ -192,7 +192,7 @@
     <div class="modal fade" id="mEstado" tabindex="-1" aria-label="Cambiar estado"><div class="modal-dialog ">
         <form class="modal-content" method="post" enctype="multipart/form-data" action="estado.html" autocomplete="off">
             <div class="modal-header py-2"><h2 class="modal-title h6">Cambiar estado</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-            <div class="modal-body"><input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="estado"><input type="hidden" name="id" value="6">        <label class="form-label w-100">Nuevo estado <select class="form-select" name="estado"><option value="ESPERAR_RJP">Esperar R.J.P.</option><option value="CON_DEUDA">Con deuda</option><option value="DENEGADA">Denegada</option></select></label>
+            <div class="modal-body"><input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="accion" value="estado"><input type="hidden" name="id" value="6">        <label class="form-label w-100">Nuevo estado <select class="form-select" name="estado"><option value="ESPERAR_RJP">Esperar R.J.P.</option><option value="CON_DEUDA">Con deuda</option><option value="DENEGADA">Denegada</option></select></label>
             <label class="form-label w-100">Motivo<textarea class="form-control" name="motivo" rows="2" maxlength="1000" ></textarea></label>
 </div>
             <div class="modal-footer py-2"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Volver</button><button class="btn btn-primary">Cambiar estado</button></div>
@@ -219,13 +219,13 @@ document.addEventListener('show.bs.modal', e => {
         if (b) { b.form.elements.monto.value = b.dataset.monto; }
     });
     // Los intereses se calculan a la fecha elegida. Si el monto se escribió a mano, no se toca.
-    const neto = 1250000, tasa = 0.06, desde = '2023-02-14';
+    const neto = 1250000, capital = 1250000, tasa = 0.06, desde = '2023-02-14';
     document.addEventListener('change', e => {
         if (e.target.name !== 'fecha_pago') return;
         const b = e.target.form.querySelector('[data-con-intereses]'), campo = e.target.form.elements.monto;
         if (!b || !e.target.value) return;
         const antes = b.dataset.monto;
-        const total = neto + Math.round(neto * (tasa / 365) * diasEntre(desde, e.target.value) * 100) / 100;
+        const total = capital + Math.round(neto * (tasa / 365) * diasEntre(desde, e.target.value) * 100) / 100;
         b.dataset.monto = fmtMoneda(total).replace('$ ', '');
         b.textContent = 'Con intereses: ' + fmtMoneda(total);
         if (campo.value === antes) { campo.value = b.dataset.monto; }

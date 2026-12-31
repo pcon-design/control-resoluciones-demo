@@ -9,7 +9,7 @@
     <link href="../assets/css/estilos.css" rel="stylesheet">
 <link href="../assets/css/demo.css" rel="stylesheet">
 </head>
-<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 31/12/2026.</div>
 <nav class="navbar navbar-expand-lg barra">
     <div class="container-fluid">
         <a class="navbar-brand" href="../inicio.html">
@@ -36,7 +36,7 @@
                             <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
                             <li>
                                 <form method="post" action="../index.html" class="m-0">
-                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
                                 </form>
                             </li>
                         </ul>
@@ -65,14 +65,14 @@
             <div class="card-header py-2 d-flex justify-content-between align-items-center"><span class="fw-semibold">Estado</span><span class="badge text-bg-info">En curso</span></div>
             <div class="card-body">
                 <table class="table table-sm tabla-calculo">
-                    <tr><td>Monto resolución</td><td class="num">$ 1.980.000,00</td></tr>
+                                        <tr><td>Monto resolución</td><td class="num">$ 1.980.000,00</td></tr>
                     <tr><td>Deuda</td><td class="num">$ 0,00</td></tr>
                     <tr class="fw-bold"><td>Neto a cobrar</td><td class="num ">$ 1.980.000,00</td></tr>
-                                            <tr class="fw-bold"><td>Total acordado <span class="fw-normal text-muted">(10/12/2026)</span></td><td class="num">$ 2.789.467,40</td></tr>
+                                                                <tr class="fw-bold"><td>Total acordado <span class="fw-normal text-muted">(10/12/2026)</span></td><td class="num">$ 2.789.467,40</td></tr>
                                                         </table>
                                                                                     <div class="caja-grupo mb-2">
                         <a class="fw-semibold" href="../grupos/ver--id-3.html"><i class="bi bi-collection"></i> Grupo 7/2026</a>
-                                                <div class="small text-muted">2 cuota(s) de hasta $ 2.500.000,00 · 0 cobrada(s)</div>
+                                                <div class="small text-muted"> 2 cuota(s), cuota de hasta $ 2.500.000,00 · 0 cobrada(s)</div>
                     </div>
                                                                                             </div>
         </div>
@@ -82,7 +82,7 @@
             <div class="card-body">
                                     <a class="btn btn-outline-danger btn-sm w-100" href="../assets/demo/resolucion_demo.pdf" target="_blank"><i class="bi bi-eye"></i> Ver PDF</a>
                                                     <form method="post" enctype="multipart/form-data" action="subir_pdf.html" class="input-group input-group-sm mt-2">
-                        <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="id" value="10">
+                        <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="id" value="10">
                         <input type="file" class="form-control" name="pdf" accept="application/pdf,.pdf" required aria-label="Archivo PDF">
                         <button class="btn btn-outline-primary">Reemplazar</button>
                     </form>
@@ -114,11 +114,11 @@
         <div class="card shadow-sm mb-3">
             <div class="card-header py-2 fw-semibold"><i class="bi bi-clock-history"></i> Historial</div>
             <ul class="list-group list-group-flush small">
-                                    <li class="list-group-item py-2"><span class="text-muted">22/12/2026 12:39 · demo</span> · <strong>PDF adjuntado</strong>
+                                    <li class="list-group-item py-2"><span class="text-muted">31/12/2026 01:06 · demo</span> · <strong>PDF adjuntado</strong>
                                                 </li>
-                                    <li class="list-group-item py-2"><span class="text-muted">22/12/2026 12:39 · demo</span> · <strong>Acuerdo: Grupo 7/2026</strong>
-                        (Pendiente → En curso)                        <div>Total acordado $ 2.789.467,40 al 10/12/2026 · 2 cuota(s) de hasta $ 2.500.000,00</div></li>
-                                <li class="list-group-item py-2 text-muted">Importada de la planilla el 22/12/2026</li>
+                                    <li class="list-group-item py-2"><span class="text-muted">31/12/2026 01:06 · demo</span> · <strong>Acuerdo: Grupo 7/2026</strong>
+                        (Pendiente → En curso)                        <div>Total acordado $ 2.789.467,40 al 10/12/2026 · 2 cuota(s), cuota de hasta $ 2.500.000,00</div></li>
+                                <li class="list-group-item py-2 text-muted">Importada de la planilla el 31/12/2026</li>
             </ul>
         </div>
     </div>
@@ -146,13 +146,13 @@ document.addEventListener('show.bs.modal', e => {
         if (b) { b.form.elements.monto.value = b.dataset.monto; }
     });
     // Los intereses se calculan a la fecha elegida. Si el monto se escribió a mano, no se toca.
-    const neto = 1980000, tasa = 0.06, desde = '2020-02-18';
+    const neto = 1980000, capital = 1980000, tasa = 0.06, desde = '2020-02-18';
     document.addEventListener('change', e => {
         if (e.target.name !== 'fecha_pago') return;
         const b = e.target.form.querySelector('[data-con-intereses]'), campo = e.target.form.elements.monto;
         if (!b || !e.target.value) return;
         const antes = b.dataset.monto;
-        const total = neto + Math.round(neto * (tasa / 365) * diasEntre(desde, e.target.value) * 100) / 100;
+        const total = capital + Math.round(neto * (tasa / 365) * diasEntre(desde, e.target.value) * 100) / 100;
         b.dataset.monto = fmtMoneda(total).replace('$ ', '');
         b.textContent = 'Con intereses: ' + fmtMoneda(total);
         if (campo.value === antes) { campo.value = b.dataset.monto; }

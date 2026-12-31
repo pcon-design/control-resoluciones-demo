@@ -9,7 +9,7 @@
     <link href="../assets/css/estilos.css" rel="stylesheet">
 <link href="../assets/css/demo.css" rel="stylesheet">
 </head>
-<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 22/12/2026.</div>
+<body><div class="demo-cinta">Demostración con <strong>datos ficticios</strong>: no hay base de datos, los botones de guardar solo muestran un aviso. Datos al 31/12/2026.</div>
 <nav class="navbar navbar-expand-lg barra">
     <div class="container-fluid">
         <a class="navbar-brand" href="../inicio.html">
@@ -36,7 +36,7 @@
                             <li><a class="dropdown-item" href="../cambiar_clave.html"><i class="bi bi-key"></i> Cambiar contraseña</a></li>
                             <li>
                                 <form method="post" action="../index.html" class="m-0">
-                                    <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+                                    <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf">                                    <button class="dropdown-item text-danger"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
                                 </form>
                             </li>
                         </ul>
@@ -65,11 +65,10 @@
             <div class="card-header py-2 d-flex justify-content-between align-items-center"><span class="fw-semibold">Estado</span><span class="badge text-bg-success">Pagado</span></div>
             <div class="card-body">
                 <table class="table table-sm tabla-calculo">
-                    <tr><td>Monto resolución</td><td class="num">$ 95.000,00</td></tr>
-                    <tr><td>Deuda</td><td class="num">$ 0,00</td></tr>
-                    <tr class="fw-bold"><td>Neto a cobrar</td><td class="num ">$ 95.000,00</td></tr>
-                                            <tr class="fw-bold"><td>Total pagado <span class="fw-normal text-muted">(12/08/2026)</span></td><td class="num">$ 117.987,40</td></tr>
-                                                                <tr class="text-success"><td>Pagado</td><td class="num">$ 117.987,40</td></tr>
+                                            <tr><td colspan="2" class="text-muted small pb-2"><i class="bi bi-percent"></i> Resolución de intereses: el monto base ya se pagó, se paga solo el interés desde el 01/08/2022.</td></tr>
+                        <tr><td>Monto base</td><td class="num">$ 95.000,00</td></tr>
+                                                                                        <tr class="fw-bold"><td>Total pagado <span class="fw-normal text-muted">(12/08/2026)</span></td><td class="num">$ 22.987,40</td></tr>
+                                                                <tr class="text-success"><td>Pagado</td><td class="num">$ 22.987,40</td></tr>
                         <tr class="fw-bold"><td>Saldo</td><td class="num">$ 0,00</td></tr>                                    </table>
                                     <p class="mb-2 text-success"><i class="bi bi-check-circle"></i> Pagada el <strong>12/08/2026</strong></p>
                                                                                                                                             </div>
@@ -79,7 +78,7 @@
             <div class="card-header py-2 fw-semibold"><i class="bi bi-file-earmark-pdf"></i> PDF de la resolución</div>
             <div class="card-body">
                 <p class="text-muted mb-0 small">Sin PDF cargado.</p>                                    <form method="post" enctype="multipart/form-data" action="subir_pdf.html" class="input-group input-group-sm mt-2">
-                        <input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="id" value="9">
+                        <input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="id" value="9">
                         <input type="file" class="form-control" name="pdf" accept="application/pdf,.pdf" required aria-label="Archivo PDF">
                         <button class="btn btn-outline-primary">Subir</button>
                     </form>
@@ -93,9 +92,9 @@
             <div class="table-responsive"><table class="table table-sm align-middle mb-0">
                 <thead><tr><th>Fecha</th><th class="num">Monto</th><th>Comentario</th><th>Cargó</th><th></th></tr></thead><tbody>
                                     <tr><td>12/08/2026</td>
-                        <td class="num">$ 117.987,40</td>
+                        <td class="num">$ 22.987,40</td>
                         <td>Transferencia a la cuenta sueldo.</td><td>demo</td>
-                        <td class="text-end"><button class="btn btn-outline-danger btn-sm py-0" data-bs-toggle="modal" data-bs-target="#mAnularPago" data-pago="7" data-texto="$ 117.987,40 · 12/08/2026">Anular</button></td></tr>
+                        <td class="text-end"><button class="btn btn-outline-danger btn-sm py-0" data-bs-toggle="modal" data-bs-target="#mAnularPago" data-pago="7" data-texto="$ 22.987,40 · 12/08/2026">Anular</button></td></tr>
                 </tbody></table></div>
         </div>
         
@@ -121,9 +120,9 @@
         <div class="card shadow-sm mb-3">
             <div class="card-header py-2 fw-semibold"><i class="bi bi-clock-history"></i> Historial</div>
             <ul class="list-group list-group-flush small">
-                                    <li class="list-group-item py-2"><span class="text-muted">22/12/2026 12:40 · demo</span> · <strong>Pagada</strong>
-                        (Pendiente → Pagado)                        <div>$ 117.987,40 el 12/08/2026</div></li>
-                                <li class="list-group-item py-2 text-muted">Importada de la planilla el 22/12/2026</li>
+                                    <li class="list-group-item py-2"><span class="text-muted">31/12/2026 01:06 · demo</span> · <strong>Pagada</strong>
+                        (Pendiente → Pagado)                        <div>$ 22.987,40 el 12/08/2026</div></li>
+                                <li class="list-group-item py-2 text-muted">Importada de la planilla el 31/12/2026</li>
             </ul>
         </div>
     </div>
@@ -132,7 +131,7 @@
     <div class="modal fade" id="mAnularPago" tabindex="-1" aria-label="Anular pago"><div class="modal-dialog ">
         <form class="modal-content" method="post" enctype="multipart/form-data" action="../pagos/guardar.html" autocomplete="off">
             <div class="modal-header py-2"><h2 class="modal-title h6">Anular pago</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-            <div class="modal-body"><input type="hidden" name="csrf" value="1dd3a218eee794a1ac2435e7c7c372bfdc1c38ecfc165d7cd4099955eb7f14ec"><input type="hidden" name="accion" value="anular_pago"><input type="hidden" name="id" value="9">        <input type="hidden" name="pago_id" data-recibe="pago"><p class="fw-bold" data-recibe-texto></p>    <label class="form-label w-100">Motivo <span class="text-danger">*</span><textarea class="form-control" name="motivo" rows="2" maxlength="1000" required></textarea></label>
+            <div class="modal-body"><input type="hidden" name="csrf" value="6c5f3b6a535656ff79409ba1d3f39f71fddafad6b8cff90ef7cf541e162d9dbf"><input type="hidden" name="accion" value="anular_pago"><input type="hidden" name="id" value="9">        <input type="hidden" name="pago_id" data-recibe="pago"><p class="fw-bold" data-recibe-texto></p>    <label class="form-label w-100">Motivo <span class="text-danger">*</span><textarea class="form-control" name="motivo" rows="2" maxlength="1000" required></textarea></label>
 </div>
             <div class="modal-footer py-2"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Volver</button><button class="btn btn-danger">Anular pago</button></div>
         </form></div></div>
@@ -158,13 +157,13 @@ document.addEventListener('show.bs.modal', e => {
         if (b) { b.form.elements.monto.value = b.dataset.monto; }
     });
     // Los intereses se calculan a la fecha elegida. Si el monto se escribió a mano, no se toca.
-    const neto = 95000, tasa = 0.06, desde = '2022-08-01';
+    const neto = 95000, capital = 0, tasa = 0.06, desde = '2022-08-01';
     document.addEventListener('change', e => {
         if (e.target.name !== 'fecha_pago') return;
         const b = e.target.form.querySelector('[data-con-intereses]'), campo = e.target.form.elements.monto;
         if (!b || !e.target.value) return;
         const antes = b.dataset.monto;
-        const total = neto + Math.round(neto * (tasa / 365) * diasEntre(desde, e.target.value) * 100) / 100;
+        const total = capital + Math.round(neto * (tasa / 365) * diasEntre(desde, e.target.value) * 100) / 100;
         b.dataset.monto = fmtMoneda(total).replace('$ ', '');
         b.textContent = 'Con intereses: ' + fmtMoneda(total);
         if (campo.value === antes) { campo.value = b.dataset.monto; }
